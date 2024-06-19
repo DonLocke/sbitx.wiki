@@ -1,0 +1,37 @@
+Backing up your configuration files will save a lot of headaches and time when changing/reloading/upgrading your sBitx operating system.
+
+
+### Files, Purpose, and Location
+**hw_settings.ini**
+* Power output calibration data that is unique to each sBitx mainboard.
+* Located in _/home/pi/sbitx/data_
+
+**user_settings.ini**
+* Callsign and bandstacking frequency data
+* Located in _/home/pi/sbitx/data_
+
+**sbitx.db**
+* QSO logs
+* Located in _/home/pi/sbitx/data_
+
+**"filename".mc**
+* Macros such as those used in FT8 and CW modes
+* Located in _/home/pi/sbitx/web_
+
+
+### What's required?
+* A USB storage drive 1GB or larger
+* USB mouse
+* sBitx
+
+
+### Procedure
+
+These files can be backed up by opening file manager and copying them to the USB storage drive. with right click, then copy/paste.
+
+1. Power on the sBitx
+2. Insert your USB storage drive into an open port on the sBitx
+3. Open file manager and go to the directory (folder) as described above
+4. Open file manager again and go to /media/pi/"name of USb storage drive"
+5. Copy and paste the files from the sbitx folder(s) to the USB storage drive with right click actions.
+
