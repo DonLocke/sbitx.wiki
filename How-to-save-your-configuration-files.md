@@ -35,3 +35,6 @@ These files can be backed up by opening file manager and copying them to the USB
 4. Open file manager again and go to /media/pi/"name of USb storage drive"
 5. Copy and paste the files from the sbitx folder(s) to the USB storage drive with right click actions.
 
+
+
+Note: You will need to copy at minimum the **hw_settings.ini** file when changing operating systems or reflashing the SD card.
