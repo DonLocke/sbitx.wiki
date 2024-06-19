@@ -37,4 +37,4 @@ These files can be backed up by opening file manager and copying them to the USB
 
 
 
-Note: You will need to copy at minimum the **hw_settings.ini** file when changing operating systems or reflashing the SD card.
+Note: You will need to copy, at minimum, the **hw_settings.ini** file when changing operating systems or reflashing the SD card.
