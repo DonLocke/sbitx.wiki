@@ -18,5 +18,13 @@ A typical Raspberry Pi image includes:
 * Any additional applications used or required by the sBitx
 
 
+### Using Images
+
+Images can be downloaded from various sources, including the official Raspberry Pi website, third-party providers (such as developers for the sBitx), or custom-built by users.
+
+Tools like Raspberry Pi Imager or Balena Etcher are used to write the **.img** file to an SD card.
+
+Once the image is written to the SD card, it can be inserted into the Raspberry Pi. Upon powering on, the Pi will boot from this image.
+
 
 
