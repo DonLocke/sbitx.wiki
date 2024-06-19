@@ -1,6 +1,5 @@
 Installing a new Raspberry Pi image on your sBitx is used when upgrading to the 64 bit version as provided here, restoring from a backup, or resetting your radio back to the factory settings. The sBitx is unique as it is both a transceiver and a computer that contains an underlying operating system (like Windows). Copying an image file to the internal SD card is the equivalent of reformatting your hard drive in a traditional computer.
 
-More information on SD card images is available at [https://www.raspberrypi.com/documentation/computers/getting-started.html](https://www.raspberrypi.com/documentation/computers/getting-started.html)
 
 ### What is a Raspberry Pi image?
 A Raspberry Pi image is a complete snapshot of an operating system and its configured state designed to run on a Raspberry Pi computer such as the one inside your sBitx.
