@@ -22,7 +22,7 @@ Balena Etcher: Download here [https://etcher.balena.io/#download-etcher](https:/
 Win32 Disk Imager: Download here [https://win32diskimager.org/](https://win32diskimager.org/)
 
 
-_**Prepare the SD Card**_
+### Prepared the SD Card
 Insert the SD card into your card reader and connect it to your computer. Make sure the SD card is detected and properly recognized by the system.
 
 ### Write the .img File to the SD Card
