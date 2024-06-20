@@ -22,12 +22,12 @@ Balena Etcher: Download here [https://etcher.balena.io/#download-etcher](https:/
 Win32 Disk Imager: Download here [https://win32diskimager.org/](https://win32diskimager.org/)
 
 
-**### Prepare the SD Card**
+_**Prepare the SD Card**_
 Insert the SD card into your card reader and connect it to your computer. Make sure the SD card is detected and properly recognized by the system.
 
 ### Write the .img File to the SD Card
 
-_**Using Raspberry Pi Imager:**_
+_**Using Raspberry Pi Imager**_
 Open Raspberry Pi Imager.
 Click on "Choose OS" and select "Use custom" at the bottom.
 Browse to and select the .img file you downloaded.
