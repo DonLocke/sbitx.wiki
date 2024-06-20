@@ -1,7 +1,7 @@
 
 Please see the photos for reference.
 
-1. Remove the 2 screws circled in red on the top of the sBitx case [https://drive.proton.me/urls/G9GNC26DVM#3fC8pw5ZvfEz](https://drive.proton.me/urls/G9GNC26DVM#3fC8pw5ZvfEz)
+1. Remove the 2 screws circled in red on the top of the sBitx case [HERE](https://drive.proton.me/urls/G9GNC26DVM#3fC8pw5ZvfEz)
 
 2. Loosen the 2 screws circled in blue on the bottom of the sBitx case [https://drive.proton.me/urls/M04037NC1C#H0tY8BgBssjN](https://drive.proton.me/urls/M04037NC1C#H0tY8BgBssjN)
 
