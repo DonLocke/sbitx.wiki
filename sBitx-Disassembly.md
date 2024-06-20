@@ -7,9 +7,9 @@ Please see the photos for reference.
 
 3. Gently pry the top and bottom case apart
 
-4. Rest the top on its speaker
+4. Rest the top on its speaker [Photo 3](https://drive.proton.me/urls/GQHER8WD64#TQH1rTo8a4t9)
 
-5. Gently remove the SD card [Photo 3](https://drive.proton.me/urls/PAQX5D5DDR#LgOVyATv7ktN)
+5. Gently remove the SD card [Photo 4](https://drive.proton.me/urls/PAQX5D5DDR#LgOVyATv7ktN)
 
 
 
