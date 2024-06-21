@@ -32,7 +32,7 @@ These files can be backed up by opening file manager and copying them to the USB
 1. Power on the sBitx
 2. Insert your USB storage drive into an open port on the sBitx
 3. Open file manager and go to the directory (folder) as described above
-4. Open file manager again and go to /media/pi/"name of USb storage drive"
+4. Open file manager again and go to /media/pi/"name of USB storage drive"
 5. Copy and paste the files from the sbitx folder(s) to the USB storage drive with right click actions.
 
 
