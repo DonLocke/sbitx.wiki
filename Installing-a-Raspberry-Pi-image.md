@@ -28,6 +28,8 @@ Insert the SD card into your card reader and connect it to your computer. Make s
 ### Write the .img.xz File to the SD Card
 
 
+Some people have reported that writing the img.xz file is throwing errors. You can extract or unzip the file and save the sb64p1.img file. Then use the sb64p1.image file with your preferred imager tool below.
+
 
 _**Using Raspberry Pi Imager**_
 
