@@ -17,9 +17,9 @@ Installing a Raspberry Pi image to your sBitx is required when you want to resto
 ### **Download and Install the Imaging Tool**
 Choose one of the following tools and install it on your computer:
 
-Raspberry Pi Imager: Download here [https://www.raspberrypi.com/software/](https://www.raspberrypi.com/software/)
-Balena Etcher: Download here [https://etcher.balena.io/#download-etcher](https://etcher.balena.io/#download-etcher)
-Win32 Disk Imager: Download here [https://win32diskimager.org/](https://win32diskimager.org/)
+* Raspberry Pi Imager: Download here [https://www.raspberrypi.com/software/](https://www.raspberrypi.com/software/)
+* Balena Etcher: Download here [https://etcher.balena.io/#download-etcher](https://etcher.balena.io/#download-etcher)
+* Win32 Disk Imager: Download here [https://win32diskimager.org/](https://win32diskimager.org/)
 
 
 ### Prepared the SD Card
@@ -29,26 +29,20 @@ Insert the SD card into your card reader and connect it to your computer. Make s
 
 _**Using Raspberry Pi Imager**_
 Open Raspberry Pi Imager.
+Do not choose anything for the Raspberry Pi Device section!
 Click on "Choose OS" and select "Use custom" at the bottom.
-Browse to and select the .img file you downloaded.
-Click on "Choose SD Card" and select your SD card from the list.
+Browse to and select the sb64p1.img.xz file you downloaded.
+Click on "Choose Storage" and select your SD card from the list.
 Click "Write" to start the process.
 Wait for the process to complete, then safely eject the SD card.
 
 _**Using Balena Etcher:**_
 Open Balena Etcher.
-Click "Flash from file" and select the .img file.
+Click "Flash from file" and select the sb64p1.img.xz file.
 Click "Select target" and choose your SD card.
 Click "Flash" to start the writing process.
 Wait for the process to complete, then safely eject the SD card.
 
-_**Using Win32 Disk Imager:**_
-Open Win32 Disk Imager.
-Click the folder icon to browse and select the .img file.
-In the "Device" dropdown, select your SD card.
-Click "Write" to start the process.
-Confirm any prompts and wait for the process to complete.
-Safely eject the SD card when done.
 
 _**Tips:**_
 Ensure the SD card has enough capacity for the image.
