@@ -19,16 +19,15 @@ Choose one of the following tools and install it on your computer:
 
 * Raspberry Pi Imager: Download here [https://www.raspberrypi.com/software/](https://www.raspberrypi.com/software/)
 * Balena Etcher: Download here [https://etcher.balena.io/#download-etcher](https://etcher.balena.io/#download-etcher)
-* Win32 Disk Imager: Download here [https://win32diskimager.org/](https://win32diskimager.org/)
 
 
-### Prepared the SD Card
+### Prepare the SD Card
 Insert the SD card into your card reader and connect it to your computer. Make sure the SD card is detected and properly recognized by the system.
 
 ### Write the .img.xz File to the SD Card
 
 
-Some people have reported that writing the img.xz file is throwing errors. You can extract or unzip the file and save the sb64p1.img file. Then use the sb64p1.image file with your preferred imager tool below.
+Some people have reported that writing the img.xz file is throwing errors. You can extract or unzip the file and save the **sb64p1.img** file. Then use the sb64p1.img file with your preferred imager tool below.
 
 
 _**Using Raspberry Pi Imager**_
@@ -36,7 +35,7 @@ _**Using Raspberry Pi Imager**_
 * Open Raspberry Pi Imager.
 * Do not choose anything for the Raspberry Pi Device section!
 * Click on "Choose OS" and select "Use custom" at the bottom.
-* Browse to and select the sb64p1.img.xz file you downloaded.
+* Browse to and select the **sb64p1.img.xz** file you downloaded.
 * Click on "Choose Storage" and select your SD card from the list.
 * Click "Write" to start the process.
 * Wait for the process to complete, then safely eject the SD card.
@@ -46,16 +45,19 @@ _**Using Raspberry Pi Imager**_
 _**Using Balena Etcher:**_
 
 * Open Balena Etcher.
-* Click "Flash from file" and select the sb64p1.img.xz file.
+* Click "Flash from file" and select the **sb64p1.img.xz** file.
 * Click "Select target" and choose your SD card.
 * Click "Flash" to start the writing process.
 * Wait for the process to complete, then safely eject the SD card.
+
 
 
 _**Tips:**_
 Ensure the SD card has enough capacity for the image.
 Backup any important data on the SD card before writing the image, as this process will erase all existing data.
 Make sure to safely eject the SD card after the writing process to prevent data corruption.
+
+
 
 _**Troubleshooting:**_
 If the SD card is not recognized, try using a different card reader or USB port.
