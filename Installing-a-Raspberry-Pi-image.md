@@ -7,7 +7,9 @@ Installing a Raspberry Pi image to your sBitx is required when you want to resto
 * A 32GB or larger SD card (such as the one you removed from the sBitx - Make a backup first!)
 * A SD card reader
 * The file that you want to install such as the one that can be downloaded here [https://github.com/drexjj/sbitx/releases/tag/sBitx-3025-64b-Prod](https://github.com/drexjj/sbitx/releases/tag/sBitx-3025-64b-Prod)
-* A utility to write the image to the SD card (e.g., Raspberry Pi Imager, Balena Etcher, or Win32 Disk Imager)
+* A utility to write the image to the SD card (e.g., Raspberry Pi Imager or Balena Etcher)
+* sBitx
+* Phillips screwdriver
 
 
 
@@ -63,3 +65,9 @@ _**Troubleshooting:**_
 If the SD card is not recognized, try using a different card reader or USB port.
 Ensure that the .img file is not corrupted by verifying its checksum (if provided by the source).
 Once the SD card is prepared with the image, insert it into your Raspberry Pi, power it on, and it should boot from the newly written image.
+
+
+
+### Placing the SD Card into your sBitx
+You will have to remove the case of the ransceiver to gain access to the SD card. Please see the wiki article
+[HERE](https://github.com/drexjj/sbitx/wiki/sBitx-Disassembly)
