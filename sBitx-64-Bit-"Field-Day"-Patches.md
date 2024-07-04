@@ -9,6 +9,6 @@ All Available patches are located below.
 
 
 ## Patch 1 _sb64prodpatch0624_ for the sBitx 64 bit release, code name, "Field Day"
-Released 6/23/24 [https://github.com/drexjj/sbitx-ham-apps/wiki/sBitx-64-bit-Field-Day-Patch-1](https://github.com/drexjj/sbitx-ham-apps/wiki/sBitx-64-bit-Field-Day-Patch-1)
+Released 6/23/24 [https://github.com/drexjj/sbitx/wiki/sBitx-64-bit-Field-Day-Patch-1](https://github.com/drexjj/sbitx/wiki/sBitx-64-bit-Field-Day-Patch-1)
 
 
