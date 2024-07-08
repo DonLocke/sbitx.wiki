@@ -4,7 +4,7 @@ Make a complete backup of your SD card inside the radio. This is helpful for res
 
 ### What's required?
 * A blank USB storage drive 32GB or larger (**_This will erase everything on on the USB storage drive connected!!!_**)
-* USB mouse (optional)
+* USB mouse
 * sBitx
 
 
