@@ -9,6 +9,7 @@ Installing a Raspberry Pi image to your sBitx is required when you want to resto
 * The file that you want to install such as the one that can be downloaded here [https://github.com/drexjj/sbitx/releases/tag/sBitx-3025-64b-Prod](https://github.com/drexjj/sbitx/releases/tag/sBitx-3025-64b-Prod)
 * A utility to write the image to the SD card (e.g., Raspberry Pi Imager or Balena Etcher)
 * sBitx
+* USB mouse
 * Phillips screwdriver
 
 
