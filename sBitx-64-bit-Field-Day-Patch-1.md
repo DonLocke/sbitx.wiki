@@ -22,7 +22,7 @@ cd ~/Downloads && wget https://github.com/drexjj/sbitx-ham-apps/raw/main/sb64pro
 Reboot your system after the install is complete.
 
 
-### Change List
+### Change List:
 
 - Reorganizes the menu items for sBitx, sBitx Toolbox, and Freedv to the Ham Radio menu
 - Adds a shortcut to the Ham Radio menu on the desktop
