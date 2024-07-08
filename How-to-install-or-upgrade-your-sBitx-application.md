@@ -3,7 +3,7 @@ This procedure identifies the installation and upgrade process to use the optimi
 
 ### What's required?
 * USB mouse
-Valid internet connection
+* Valid internet connection
 * sBitx
 
 
