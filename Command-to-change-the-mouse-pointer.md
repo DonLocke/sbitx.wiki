@@ -2,7 +2,7 @@ This procedure will change the mouse pointer in the sBitx app (not the web versi
 
 ### What's required?
 * The native keyboard app on the sBitx
-* External mouse and keyboard (optional)
+* External mouse (required) and keyboard (optional)
 
 
 ### Procedure
