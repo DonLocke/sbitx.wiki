@@ -1,6 +1,13 @@
 This procedure identifies the installation and upgrade process to use the optimized, sBitx application on your transceiver.
 
 
+### What's required?
+* USB mouse
+Valid internet connection
+* sBitx
+
+
+
 
 ### To install on your system:
 
