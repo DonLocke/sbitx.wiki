@@ -1,6 +1,13 @@
 ### This a patch for the sBitx 64 bit release, code name, "Field Day"
 
 
+### What's required?
+* USB mouse
+* Valid internet connection
+* sBitx
+
+
+
 ### To install on your system:
 
 Open the web browser on your sBitx to this wiki page.
