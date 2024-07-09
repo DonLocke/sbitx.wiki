@@ -17,7 +17,9 @@ This procedure will change the mouse pointer in the sBitx app (not the web versi
 Other options that you can type in step 5.
 
 **\MP LEFT**
+
 **\MP RIGHT**
+
 **\MP BLANK**
 
 
