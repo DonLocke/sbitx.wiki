@@ -35,9 +35,9 @@ You will need to use an external keyboard with your sBitx - USB or wireless - to
     * Press 8 from raspi-config main screen to update, then reboot.
     * Launch raspi-config again and Use the keyboard cursor keys and select "Advanced Options"
     * Select Bootloader Version
-    * Select Use Latest Version of boot ROM software, then reboot
+    * Select "Use Latest Version of boot ROM software", then reboot
 
-5) If step (4) succeded, then reboot your Raspberry Pi with the USB Flash Drive inserted.  Don't be impatient at this point as a new OS can take a couple of minutes to complete the first time you boot it.
+5) If step (4) succeeded, then reboot your Raspberry Pi with the USB Flash Drive inserted.  Don't be impatient at this point as a new OS can take a couple of minutes to complete the first time you boot it.
 
 Once your system has booted, copy and past the IMPORTANT files for your sBitx over to the new sbitx folder in your HOME directory.
 
