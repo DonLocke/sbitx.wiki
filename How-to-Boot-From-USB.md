@@ -10,9 +10,7 @@ First up, you will need a 32Gb or 64Gb USB Flash Drive and then install the Oper
 
 Go here to find the latest 64Bit version of the OS by JJ and team : https://github.com/drexjj/sbitx
 
-To install the OS image, I prefer to use the Official "Raspberry Pi Imager" found here : https://www.raspberrypi.com/software/ 
-
-With the "Raspberry Pi Imager", you can go into the advanced menu and set up your wifi and other things before the install of the OS image. Don't forget to turn SSH on!
+To install the OS image, please refer to the wiki article [HERE](https://github.com/drexjj/sbitx/wiki/Installing-a-Raspberry-Pi-image)
 
 When it's finished with the OS install, put the USB Flash Drive to one side for now ...
 
