@@ -30,7 +30,12 @@ You will need to use an external keyboard with your sBitx - USB or wireless - to
 
 4) Use the keyboard cursor keys and select "USB Boot" (newer versions have "NVMe/USB Boot")
 
-NOTE: If this step fails with an error, you will need to update your bootloader. In that case, to fix it, follow along with the info by Dave N1AI here : https://groups.io/g/BITX20/message/108291
+* NOTE: If this step fails with an error, you will need to update your bootloader and select the latest version. 
+    * Connect your sBitx to a working network
+    * Press 8 from raspi-config main screen to update, then reboot.
+    * Launch raspi-config again and Use the keyboard cursor keys and select "Advanced Options"
+    * Select Bootloader Version
+    * Select Use Latest Version of boot ROM software, then reboot
 
 5) If step (4) succeded, then reboot your Raspberry Pi with the USB Flash Drive inserted.  Don't be impatient at this point as a new OS can take a couple of minutes to complete the first time you boot it.
 
