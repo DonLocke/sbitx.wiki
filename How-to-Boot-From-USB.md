@@ -45,6 +45,6 @@ Huh? "Important Files"? ... yes, and you will find them on the original microSD 
 
 
 
-LAST NOTE:  You can take the USB Flash Drive out and boot from the internal microSD card again if you wish to. Be aware that it will take about 30 seconds for the boot routine to boot when there is no USB Drive inserted.
+LAST NOTE:  You can take the USB Flash Drive out and boot from the internal microSD card again if you wish to. Be aware that it will take about 30 seconds for the boot routine to complete when there is no USB Drive inserted.
 
 
