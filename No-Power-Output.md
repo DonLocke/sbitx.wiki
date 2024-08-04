@@ -3,6 +3,6 @@ Numerous sBitx owners lacking proficiency in English may try to change the defau
 This is a phenomenon that exists in both the stock and 64 bit versions of sBitx application and may be occurring due to missing language translations in sBitx code.
 
 
-Workaround:
+### Workaround:
 
 You can set your Raspberry Pi language to **en (English)** in the Raspberry Pi Configuration - Localisation area.
