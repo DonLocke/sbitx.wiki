@@ -18,7 +18,7 @@ To make this replacement:
 
 ## Use a USB microphone
 
-If you're already using the [sBitX Toolbox](https://github.com/drexjj/sBITX-toolbox64), you have access to a USB Microphone app that will allow many USB-connected microphones or headsets to work well with the sBitX radio software.
+If you're already using the [sBitX Toolbox](https://github.com/drexjj/sBITX-toolbox64), you have access to a USB Microphone app that will allow many USB-connected microphones or headsets which work well with the sBitX radio software.
 
 ## Use a wireless microphone
 
