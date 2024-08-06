@@ -1,4 +1,4 @@
-# sBitX Microphone Alternatives by WD0OM and W9JES
+# sBitx Microphone Alternatives by WD0OM and W9JES
 
 The sBitX v3, as shipped, comes with a microphone that is generally thought to produce substandard results on SSB due to it's low gain and hollow sound. Here are some ways to achieve better results.
 
