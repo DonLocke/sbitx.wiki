@@ -22,18 +22,18 @@ You will need to use an external keyboard with your sBitx - USB or wireless - to
 
 1) In the terminal, type "sudo raspi-config" (without the quotes) and this will open up the configuration program.
 
-2) Use the keyboard cursor keys and select "Advanced Options"
+2) Use the keyboard cursor keys and select "**Advanced Options**"
 
-3) Use the keyboard cursor keys and select "Boot Order"
+3) Use the keyboard cursor keys and select "**Boot Order**"
 
-4) Use the keyboard cursor keys and select "USB Boot" (newer versions have "NVMe/USB Boot")
+4) Use the keyboard cursor keys and select "**USB Boot**" (newer versions have "**NVMe/USB Boot"**)
 
 * NOTE: If this step fails with an error, you will need to update your bootloader and select the latest version. 
     * Connect your sBitx to a working network
     * Press 8 from raspi-config main screen to update, then reboot.
-    * Launch raspi-config again and Use the keyboard cursor keys and select "Advanced Options"
-    * Select Bootloader Version
-    * Select "Use Latest Version of boot ROM software", then reboot
+    * Launch raspi-config again and Use the keyboard cursor keys and select "**Advanced Options**"
+    * Select **Bootloader Version**
+    * Select "**Use Latest Version of boot ROM software**", then reboot
 
 5) If step (4) succeeded, then reboot your Raspberry Pi with the USB Flash Drive inserted.  Don't be impatient at this point as a new OS can take a couple of minutes to complete the first time you boot it.
 
