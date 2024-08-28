@@ -1,3 +1,7 @@
+## This page has been deprecated due to the availability of a new Pi image.
+
+
+
 ### This a patch for the sBitx 64 bit release, code name, "Field Day"
 
 
