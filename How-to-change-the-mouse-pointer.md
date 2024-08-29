@@ -24,3 +24,16 @@ Other options that you can type in step 5.
 
 
 The default is **\MP LEFT**
+
+
+
+
+***
+
+The **sBitx 64 bit v3.1 - BTS** image contains an application that automatically hides the mouse pointer on idle. You can restore the default functionality with this script.
+
+Open terminal then copy/paste this command and reboot.
+```console
+cd Downloads && sudo wget https://github.com/drexjj/sbitx/raw/main/mouse-restore && sudo chmod +x mouse-restore && ./mouse-restore
+```
+
