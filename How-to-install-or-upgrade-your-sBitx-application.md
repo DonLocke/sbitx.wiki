@@ -9,7 +9,7 @@ This procedure identifies the installation and upgrade process to use the optimi
 
 
 
-### To install on your system:
+### To install on your existing 64 bit system:
 
 
 
