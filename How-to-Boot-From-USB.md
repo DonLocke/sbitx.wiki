@@ -8,9 +8,9 @@ Do you want to try the new 64 Bit version without opening the case on your sBitx
 
 First up, you will need a 32Gb or 64Gb USB Flash Drive and then install the Operating System (OS) on it.
 
-Go here to find the latest 64Bit version of the OS by JJ and team : https://github.com/drexjj/sbitx
+Go here to find the latest 64Bit version of the OS by JJ and team : [Releases](https://github.com/drexjj/sbitx/releases)
 
-To install the OS image, please refer to the wiki article [HERE](https://github.com/drexjj/sbitx/wiki/Installing-a-Raspberry-Pi-image)
+To install the OS image, please refer to the wiki article [HERE](https://github.com/drexjj/sbitx/wiki/Installing-a-sBitx-image)
 
 When it's finished with the OS install, put the USB Flash Drive to one side for now ...
 
