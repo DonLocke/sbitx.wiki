@@ -10,7 +10,7 @@ Note: Full output power requires 12vdc - 14vdc
 * Transmit : 9A
 
 
-## Nominal Power Output
+## Nominal Power Output Per Band
 
 * 80m - 25w
 * 40m - 25w
