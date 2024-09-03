@@ -10,9 +10,12 @@ Your sBitx with USB boot enabled. See here for the process - [USB Boot Setup](ht
 A 32GB or larger USB drive flashed using the procedure at - [Flashing the SD card](https://github.com/drexjj/sbitx/wiki/Installing-a-sBitx-image)
 
 ### Procedure:
+Please ensure that you've backed up your sBitx data files first. See [HERE](https://github.com/drexjj/sbitx/wiki/How-to-save-your-configuration-files) for details.
+
+
 1. Download and install the latest sBitx img file on a USB drive
     * Follow this procedure [HERE](https://github.com/drexjj/sbitx/wiki/Installing-a-sBitx-image) and select the USB drive
-2. Boot from USB Drive
+2. Boot from USB Drive (This will take about 30 seconds)
     * Insert your USB drive to the sBitx and power it on.
     * Ensure the sBitx boots from the USB drive and is functioning correctly.
 3. Open the SD Card Copier Tool
