@@ -27,6 +27,17 @@ Backing up your configuration files will save a lot of headaches and time when c
 
 ### Procedure
 
+These files can be backed up easily by using the sBitx-Toolbox application called EZ Data.
+
+1. Power on the sBitx
+2. Insert your USB storage drive into an open port on the sBitx
+3. Open sBitx-Toolbox, then open **EZ Data**
+4. Select Refresh and find your USB drive
+5. Press the "Backup Files To The Selected USB Drive" button and wait for a dialog stating it completed.
+
+
+### Alternate Procedure
+
 These files can be backed up by opening file manager and copying them to the USB storage drive. with right click, then copy/paste.
 
 1. Power on the sBitx
