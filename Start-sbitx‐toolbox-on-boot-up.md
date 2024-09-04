@@ -3,5 +3,5 @@
 Run this command in termnal, then reboot your sBitx
 
 ```console
-cd Downloads && wget https://raw.githubusercontent.com/drexjj/sbitx/main/tb-boot.sh && chmod +x ./tb-boot.sh && ./tb_boot.sh
+cd Downloads && wget https://raw.githubusercontent.com/drexjj/sbitx/main/tb-boot.sh && chmod +x ./tb-boot.sh && ./tb-boot.sh
 ```
