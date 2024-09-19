@@ -1,7 +1,7 @@
 # Here are some specifications for the sBitx V3
 
 ## Recommended Voltage Range
-11.1vdc - 14vdc
+* 11.1vdc - 14vdc
 
 Note: Full output power requires 12vdc - 14vdc
 
