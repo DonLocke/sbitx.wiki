@@ -9,4 +9,5 @@ This Wiki will be populated over time so please be patient. The sBitx 64 bit pro
 
 ## Need help or want to contribute? [https://github.com/drexjj/sbitx/wiki/Additional-Resources](https://github.com/drexjj/sbitx/wiki/Additional-Resources)
 
-## sBitx V3 Specifications [https://github.com/drexjj/sbitx/wiki/sBitx-V3-Specifications](https://github.com/drexjj/sbitx/wiki/sBitx-V3-Specifications)
+## sBitx V3 Specifications
+[https://github.com/drexjj/sbitx/wiki/sBitx-V3-Specifications](https://github.com/drexjj/sbitx/wiki/sBitx-V3-Specifications)
