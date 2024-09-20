@@ -49,7 +49,7 @@ This Wiki will be populated over time so please be patient. The sBitx 64 bit pro
 ### CW Decoding Tips
 [https://github.com/drexjj/sbitx/wiki/CW-Decoding-Tips](https://github.com/drexjj/sbitx/wiki/CW-Decoding-Tips)
 
-### Using XDX CLuster
+### Using XDX Cluster
 [https://github.com/drexjj/sbitx/wiki/Xdx-DX-Cluster](https://github.com/drexjj/sbitx/wiki/Xdx-DX-Cluster)
 
 
