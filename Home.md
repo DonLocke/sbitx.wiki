@@ -12,3 +12,6 @@ This Wiki will be populated over time so please be patient. The sBitx 64 bit pro
 
 ## sBitx V3 Specifications
 [https://github.com/drexjj/sbitx/wiki/sBitx-V3-Specifications](https://github.com/drexjj/sbitx/wiki/sBitx-V3-Specifications)
+
+## First Time Installation or Upgrade to 64 Bit sBitx
+[https://github.com/drexjj/sbitx/wiki/How-to-install-or-upgrade-your-sBitx-application](https://github.com/drexjj/sbitx/wiki/How-to-install-or-upgrade-your-sBitx-application)
