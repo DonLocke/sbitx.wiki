@@ -16,6 +16,9 @@ This Wiki will be populated over time so please be patient. The sBitx 64 bit pro
 ## How to Backup Your Entire SD Card
 [https://github.com/drexjj/sbitx/wiki/How-to-backup-your-SD-Card](https://github.com/drexjj/sbitx/wiki/How-to-backup-your-SD-Card)
 
+## Saving Your Configuration Files
+[https://github.com/drexjj/sbitx/wiki/How-to-save-your-configuration-files](https://github.com/drexjj/sbitx/wiki/How-to-save-your-configuration-files)
+
 ## First Time Installation Or Upgrade To the Preconfigured 64 Bit sBitx Platform
 [https://github.com/drexjj/sbitx/wiki/How-to-install-or-upgrade-your-sBitx-application](https://github.com/drexjj/sbitx/wiki/How-to-install-or-upgrade-your-sBitx-application)
 
