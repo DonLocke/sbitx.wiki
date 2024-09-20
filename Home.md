@@ -18,3 +18,4 @@ This Wiki will be populated over time so please be patient. The sBitx 64 bit pro
 
 ## Try Our Preconfigured 64 Bit sBitx Platform Via USB Drive Or Install Without Opening The Case
 [https://github.com/drexjj/sbitx/wiki/How-to-Boot-From-USB](https://github.com/drexjj/sbitx/wiki/How-to-Boot-From-USB)
+[https://github.com/drexjj/sbitx/wiki/Flash-the-Internal-SD-Card-from-a-USB-Drive-using-SD-Card-Copier](https://github.com/drexjj/sbitx/wiki/Flash-the-Internal-SD-Card-from-a-USB-Drive-using-SD-Card-Copier)
