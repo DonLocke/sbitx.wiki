@@ -7,11 +7,14 @@ Here you will find some common questions answered and procedures to ensure that 
 This Wiki will be populated over time so please be patient. The sBitx 64 bit project is not affiliated with HF Signals; rather it is developed, enhanced, and supported by W9JES, W2JON, N1QM, OZ7BX, and KF7YDU.
 
 
-## Need help or want to contribute?
+## Need Help Or Want To Contribute?
 [https://github.com/drexjj/sbitx/wiki/Additional-Resources](https://github.com/drexjj/sbitx/wiki/Additional-Resources)
 
 ## sBitx V3 Specifications
 [https://github.com/drexjj/sbitx/wiki/sBitx-V3-Specifications](https://github.com/drexjj/sbitx/wiki/sBitx-V3-Specifications)
 
-## First Time Installation or Upgrade to 64 Bit sBitx
+## First Time Installation Or Upgrade To the Preconfigured 64 Bit sBitx Platform
 [https://github.com/drexjj/sbitx/wiki/How-to-install-or-upgrade-your-sBitx-application](https://github.com/drexjj/sbitx/wiki/How-to-install-or-upgrade-your-sBitx-application)
+
+## Try Our Preconfigured 64 Bit sBitx Platform Via USB Drive Or Install Without Opening The Case
+[https://github.com/drexjj/sbitx/wiki/How-to-Boot-From-USB](https://github.com/drexjj/sbitx/wiki/How-to-Boot-From-USB)
