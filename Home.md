@@ -55,7 +55,7 @@ This Wiki will be populated over time so please be patient. The sBitx 64 bit pro
 
 ## Troubleshooting
 
-### Changed Language Caused No Output RF
+### Language Change Causes No Output RF
 [https://github.com/drexjj/sbitx/wiki/No-Power-Output](https://github.com/drexjj/sbitx/wiki/No-Power-Output)
 
 
