@@ -1,4 +1,4 @@
-# Welcome to the sBitx 64 bit project Wiki.
+# Welcome to the sBitx 64 Bit project Wiki.
 
 
 Here you will find some common questions answered and procedures to ensure that you are on your way to enjoy the new features and performance of the sBitx transceiver.
