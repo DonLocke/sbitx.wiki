@@ -49,8 +49,11 @@ This Wiki will be populated over time so please be patient. The sBitx 64 bit pro
 ### CW Decoding Tips
 [https://github.com/drexjj/sbitx/wiki/CW-Decoding-Tips](https://github.com/drexjj/sbitx/wiki/CW-Decoding-Tips)
 
-### Using XSX CLuster
+### Using XDX CLuster
 [https://github.com/drexjj/sbitx/wiki/Xdx-DX-Cluster](https://github.com/drexjj/sbitx/wiki/Xdx-DX-Cluster)
+
+
+## Troubleshooting
 
 ### Changed Language Caused No Output RF
 [https://github.com/drexjj/sbitx/wiki/No-Power-Output](https://github.com/drexjj/sbitx/wiki/No-Power-Output)
