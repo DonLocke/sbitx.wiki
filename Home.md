@@ -28,9 +28,25 @@ This Wiki will be populated over time so please be patient. The sBitx 64 bit pro
 [https://github.com/drexjj/sbitx/wiki/Flash-the-Internal-SD-Card-from-a-USB-Drive-using-SD-Card-Copier](https://github.com/drexjj/sbitx/wiki/Flash-the-Internal-SD-Card-from-a-USB-Drive-using-SD-Card-Copier)
 
 
-## Upgrading The Internal SD Card And Pi Overview
+## Upgrading The Internal SD Card & Pi Overview
 [https://github.com/drexjj/sbitx/wiki/Raspberry-Pi-images](https://github.com/drexjj/sbitx/wiki/Raspberry-Pi-images)
 
 [https://github.com/drexjj/sbitx/wiki/Installing-a-sBitx-image](https://github.com/drexjj/sbitx/wiki/Installing-a-sBitx-image)
 
 [https://github.com/drexjj/sbitx/wiki/sBitx-Disassembly](https://github.com/drexjj/sbitx/wiki/sBitx-Disassembly)
+
+
+## Tips & Modifications
+### Microphone Element
+[https://github.com/drexjj/sbitx/wiki/sBitx-Microphone-Alternatives](https://github.com/drexjj/sbitx/wiki/sBitx-Microphone-Alternatives)
+
+### Start sBitx Toolbox On Boot
+[https://github.com/drexjj/sbitx/wiki/Start-sbitx%E2%80%90toolbox-on-boot-up](https://github.com/drexjj/sbitx/wiki/Start-sbitx%E2%80%90toolbox-on-boot-up)
+
+### Change The Mouse Pointer
+[https://github.com/drexjj/sbitx/wiki/How-to-change-the-mouse-pointer](https://github.com/drexjj/sbitx/wiki/How-to-change-the-mouse-pointer)
+
+### Changed Language Caused No Output RF
+[https://github.com/drexjj/sbitx/wiki/No-Power-Output](https://github.com/drexjj/sbitx/wiki/No-Power-Output)
+
+
