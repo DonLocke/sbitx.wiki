@@ -46,6 +46,12 @@ This Wiki will be populated over time so please be patient. The sBitx 64 bit pro
 ### Change The Mouse Pointer
 [https://github.com/drexjj/sbitx/wiki/How-to-change-the-mouse-pointer](https://github.com/drexjj/sbitx/wiki/How-to-change-the-mouse-pointer)
 
+### CW Decoding Tips
+[https://github.com/drexjj/sbitx/wiki/CW-Decoding-Tips](https://github.com/drexjj/sbitx/wiki/CW-Decoding-Tips)
+
+### Using XSX CLuster
+[https://github.com/drexjj/sbitx/wiki/Xdx-DX-Cluster](https://github.com/drexjj/sbitx/wiki/Xdx-DX-Cluster)
+
 ### Changed Language Caused No Output RF
 [https://github.com/drexjj/sbitx/wiki/No-Power-Output](https://github.com/drexjj/sbitx/wiki/No-Power-Output)
 
