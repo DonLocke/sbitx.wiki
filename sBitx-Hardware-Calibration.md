@@ -58,7 +58,7 @@ cd ~/Downloads && wget https://github.com/drexjj/sbitx-ham-apps/raw/main/v3power
 
 ***
 
-### If you are using an unmodified DE or V2, then please follow this procedure. **DO NOT DO THIS ON MODIFIED HARDWARE OR V3 MODELS**
+### If you are using an unmodified DE or V2, then please follow this procedure. **DO NOT DO THIS ON MODIFIED HARDWARE OR V3 MODELS!**
 
 
 ## Procedure
