@@ -1,0 +1,52 @@
+There are three sBitx models, available in two hardware configurations. The DE and V2 models feature a 40-watt amplifier using IRFZ24N MOSFETs, while the V3 model uses IRF510 MOSFETs. At one point, conversion kits were offered to upgrade older models with IRF510 MOSFETs.
+
+In earlier revisions like the DE and V2, power calibration was done using a built-in software function called TXCAL. However, this procedure is not compatible with the V3 model or converted units using IRF510 MOSFETs.
+
+All three models read and store the calibration date in a file named **hw_settings.ini** located in the _**home/pi/sbitx/data**_ folder. Each band in the file contains values for the frequency range and a scale factor, which compensates for non-linearities in the RF amplifier chain. Essentially, the scale value determines the amount of power the amplifier will output.
+```console
+[tx_band]
+f_start=3500000
+f_stop=4000000
+scale=0.0042
+```
+
+
+***
+
+### This procedure focuses on calibration of the V3 model and the older, converted models.
+
+
+### What's Required?
+* sBitx transceiver
+* 50 Ohm Dummy Load capable of handling at least 50 watts
+* External wattmeter (preferred)
+* External keyboard/mouse (optional)
+* V3 Powercal Editor app *****COMING SOON*****
+
+
+
+## Procedure
+1. Connect the wattmeter and dummy load to the sBitx via the BNC jack in the following order: sBitx → wattmeter → dummy load.
+2. Power on the sBitx transceiver and launch the sBitx app.
+3. Open the V3 Powercal Editor.
+4. Set the frequency to 3750, Mode to CW, Drive to 100, WPM to 1, AGC OFF, then type "t" in the text box.
+5. Observe the power output on the wattmeter. If you missed the reading, press "t" again.
+6. In the V3 Powercal Editor, adjust the Scale field incrementally, either increasing or decreasing the value. After each adjustment, press Save. Make small changes and repeat the previous step until the desired output is achieved. Generally, a higher scale increases output power unless oversaturation occurs.
+7. Close and restart the sBitx app, then test the new values.
+8. Repeat steps 4 through 7 for each frequency listed in the chart below, and remember to press **SAVE** in the V3 Powercal Editor after each adjustment.
+
+
+| FREQUENCY | MAX WATTS |
+|----------|----------|
+| 3750    | 25   |
+| 5330.5    | 25   |
+| 7150    | 25   |
+| 10125    | 25   |
+| 14175    | 20   |
+| 18118    | 18   |
+| 21225    | 15   |
+| 24940    | 12   |
+| 28850    | 10   |
+
+
+
