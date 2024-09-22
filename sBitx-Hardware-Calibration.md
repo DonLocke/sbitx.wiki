@@ -13,7 +13,7 @@ scale=0.0042
 
 ***
 
-### This procedure focuses on calibration of the V3 model and the older, converted models.
+### This procedure focuses on calibration of the V3 model and the converted models.
 
 
 ### What's Required?
