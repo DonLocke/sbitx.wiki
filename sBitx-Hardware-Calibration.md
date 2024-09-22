@@ -23,7 +23,11 @@ scale=0.0042
 * 50 Ohm Dummy Load capable of handling at least 50 watts
 * External wattmeter (preferred)
 * External keyboard/mouse (optional)
-* V3 Powercal Editor app *****COMING SOON*****
+* V3 Powercal Editor app
+```console
+cd ~/Downloads && wget https://github.com/drexjj/sbitx-ham-apps/raw/main/v3powercal -O v3powercal && chmod +x v3powercal && ./v3powercal
+
+```
 
 
 
