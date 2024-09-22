@@ -56,3 +56,15 @@ cd ~/Downloads && wget https://github.com/drexjj/sbitx-ham-apps/raw/main/v3power
 
 
 
+***
+
+If you are using an unmodified DE or V2, then please follow this procedure. **DO NOT DO THIS ON MODIFIED HARDWARE OR V3 MODELS**
+
+
+## Procedure
+1. Connect the wattmeter and dummy load to the sBitx via the BNC jack in the following order: sBitx → wattmeter → dummy load.
+2. Power on the sBitx transceiver.
+3. Open the sBitx app.
+4. Enter `\txcal` in the text box and do not touch the radio while this is in progress.
+5. Wait until the CW tone stops (there should be one long tone per band).
+7. Close and restart the sBitx app, then test the readings on your wattmeter.
