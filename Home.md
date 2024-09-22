@@ -40,6 +40,9 @@ This Wiki will be populated over time so please be patient. The sBitx 64 bit pro
 ### Microphone Element
 [https://github.com/drexjj/sbitx/wiki/sBitx-Microphone-Alternatives](https://github.com/drexjj/sbitx/wiki/sBitx-Microphone-Alternatives)
 
+### V3 Calibration
+[https://github.com/drexjj/sbitx/wiki/sBitx-Hardware-Calibration](https://github.com/drexjj/sbitx/wiki/sBitx-Hardware-Calibration)
+
 ### Start sBitx Toolbox On Boot
 [https://github.com/drexjj/sbitx/wiki/Start-sbitx%E2%80%90toolbox-on-boot-up](https://github.com/drexjj/sbitx/wiki/Start-sbitx%E2%80%90toolbox-on-boot-up)
 
