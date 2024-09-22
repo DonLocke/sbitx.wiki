@@ -3,6 +3,8 @@ There are three sBitx models, available in two hardware configurations. The DE a
 In earlier revisions like the DE and V2, power calibration was done using a built-in software function called TXCAL. However, this procedure is not compatible with the V3 model or converted units using IRF510 MOSFETs because of the MOSFET and power handling changes.
 
 All three models read and store the calibration data in a file named **hw_settings.ini** located in the _**home/pi/sbitx/data**_ folder. Each band in the file contains values for the frequency range and a scale factor, which compensates for non-linearities in the RF amplifier chain. Essentially, the scale value determines the amount of power the amplifier will output.
+
+Here is an example of the 80M band configuration in the file.
 ```console
 [tx_band]
 f_start=3500000
