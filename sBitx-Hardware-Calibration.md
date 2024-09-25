@@ -20,6 +20,7 @@ scale=0.0042
 
 ### What's Required?
 * sBitx transceiver
+* Internet connection to the transceiver
 * 50 Ohm Dummy Load capable of handling at least 50 watts
 * External wattmeter (preferred)
 * External keyboard/mouse (optional)
