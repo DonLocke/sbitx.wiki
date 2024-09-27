@@ -36,7 +36,7 @@ cd ~/Downloads && wget https://github.com/drexjj/sbitx-ham-apps/raw/main/v3power
 1. Connect the wattmeter and dummy load to the sBitx via the BNC jack in the following order: sBitx → wattmeter → dummy load.
 2. Power on the sBitx transceiver.
 3. Download and open the V3 Powercal Editor.
-4. Press "Start sBitx" from V3 Powercal Editor and set the Frequency to 3750, Mode to USB, Drive to 100, AGC OFF, TNPWR to 100, then press the TUNE button ON/OFF briefly (the TUNE button is found in the menu).
+4. Press "Start sBitx" from V3 Powercal Editor and set the Frequency: 3750, Mode: USB, Drive: 100, AGC: OFF, TNPWR: 100, then press the TUNE button ON/OFF briefly (the TUNE button is found in the menu).
 5. Observe the power output on the wattmeter. If you missed the reading, activate the TUNE button again.
 6. In the V3 Powercal Editor, adjust the Scale field incrementally, either increasing or decreasing the value. After each adjustment, press "Save".
 7. Press "Close sBitx" and "Start sBitx" from V3 Powercal Editor, then test the output with the TUNE button again.
