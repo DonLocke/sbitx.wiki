@@ -35,14 +35,14 @@ cd ~/Downloads && wget https://github.com/drexjj/sbitx-ham-apps/raw/main/v3power
 ## Procedure
 1. Connect the wattmeter and dummy load to the sBitx via the BNC jack in the following order: sBitx → wattmeter → dummy load.
 2. Power on the sBitx transceiver.
-3. Download and open the V3 Powercal Editor and the sBitx app.
-4. Start the sBitx app and set the frequency to 3750, Mode to CW, PITCH to 700, Drive to 100, WPM to 1, AGC OFF, then type "t" in the text box.
-5. Observe the power output on the wattmeter. If you missed the reading, press "t" again.
-6. In the V3 Powercal Editor, adjust the Scale field incrementally, either increasing or decreasing the value. After each adjustment, press Save.
-7. Close and restart the sBitx app, then test the new values.
+3. Download and open the V3 Powercal Editor.
+4. Press "Start sBitx" from V3 Powercal Editor and set the Frequency to 3750, Mode to USB, Drive to 100, AGC OFF, TNPWR to 100, then press the TUNE button ON/OFF briefly (the TUNE button is found in the menu).
+5. Observe the power output on the wattmeter. If you missed the reading, activate the TUNE button again.
+6. In the V3 Powercal Editor, adjust the Scale field incrementally, either increasing or decreasing the value. After each adjustment, press "Save".
+7. Press "Close sBitx" and "Start sBitx" from V3 Powercal Editor, then test the output with the TUNE button again.
 8. Repeat steps 4 through 7 for each frequency listed in the chart below, and remember to press **SAVE** in the V3 Powercal Editor after each adjustment.
 
-Note: Make small changes in the V3 Powercal app,  and repeat the steps 4 and 6 until the desired output is achieved. Generally, a higher scale increases output power unless oversaturation occurs.
+Note: Make small adjustments in the V3 Powercal app and repeat steps 4 and 7 until you achieve the desired output. Typically, increasing the scale factor raises the output power unless oversaturation occurs. The best approach is to gradually increase the scale factor until you reach the target power shown in the chart below. If you raise the scale factor too much, you risk overdriving the output, which can reduce MOSFET lifespan and cause spurious emissions. Decrease the scale factor until you notice a 1-watt drop in power, then make very small adjustments increasing the scale value, such as 0.00405 or 0.00406, to fine-tune.
 
 
 | FREQUENCY | MAX WATTS |
