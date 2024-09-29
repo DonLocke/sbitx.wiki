@@ -55,6 +55,9 @@ This Wiki will be populated over time so please be patient. The sBitx 64 bit pro
 ### Using XDX Cluster
 [https://github.com/drexjj/sbitx/wiki/Xdx-DX-Cluster](https://github.com/drexjj/sbitx/wiki/Xdx-DX-Cluster)
 
+### Setup VNC to connect to your sBitx
+[https://github.com/drexjj/sbitx/wiki/Setup-VNC-Viewer](https://github.com/drexjj/sbitx/wiki/Setup-VNC-Viewer)
+
 
 ## Troubleshooting
 
