@@ -22,7 +22,7 @@ RealVNC Viewer is free and supports various platforms such as Windows, macOS, Li
 
 3. **Find the sBitx IP Address**
 
-   You’ll need your Raspberry Pi's IP address to connect from another device. To find this, hover over the VNC icon in the system tray, and click on 
+   You’ll need your sBitx IP address to connect from another device. To find this, hover over the VNC icon in the system tray, and click on 
    it. The IP address will be displayed on the left side under Connectivity.
 
 4. **Download VNC Viewer on the Client Device**
@@ -32,8 +32,8 @@ RealVNC Viewer is free and supports various platforms such as Windows, macOS, Li
 
 5. **Connect to the sBitx**
 
-   In VNC Viewer on your client device, enter the Raspberry Pi’s IP address (the one you noted earlier).
+   In VNC Viewer on your client device, enter the sBitx IP address (the one you noted earlier). Hint: You can also try **_sbitx.local_**
+   Enter the sBitx username and password.
    Click Connect.
-   You will be prompted to enter the Raspberry Pi’s username and password (default is pi and hf123456).
-   Configure Remote Desktop Settings (Optional)
+   You will be prompted to enter the Raspberry Pi’s username and password (default is pi and hf12345).
 
