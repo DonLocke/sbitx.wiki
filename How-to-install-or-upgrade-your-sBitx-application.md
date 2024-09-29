@@ -17,7 +17,7 @@ This procedure identifies the installation and upgrade process to use the optimi
 * Open terminal and copy/paste this line below.
 
 ```console
-cd $HOME && git clone https://github.com/drexjj/sbitx.git && cd sbitx && ./update
+cd ~ && git clone https://github.com/drexjj/sbitx.git && cd sbitx && ./update
 ```
 
 
@@ -29,5 +29,5 @@ cd $HOME && git clone https://github.com/drexjj/sbitx.git && cd sbitx && ./updat
 * Open terminal and copy/paste this line below.
 
 ```console
-cd $HOME && cd sbitx && ./update
+cd ~\sbitx && ./update
 ```
