@@ -3,7 +3,7 @@
 ## Recommended Voltage Range
 * 11.1vdc - 14vdc
 
-Note: Full output power requires 12vdc - 14vdc at 9 amps
+Note: Full output power requires 12.5vdc - 14vdc at 9 amps
 
 ## Current Draw
 * Receive: 600 mA
