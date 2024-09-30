@@ -15,7 +15,7 @@ scale=0.0042
 
 ***
 
-### This procedure outlines the calibration process of the V3 model and converted models. While not a precise method, it will provide a good starting point. Achieving exact alignment requires additional diagnostic equipment and measurements at specific test points on the mainboard.
+### This procedure outlines the calibration process of the V3 model and converted models. While not a precise method, it will provide a good starting point. Achieving exact alignment requires additional diagnostic equipment and measurements at specific test points on the mainboard such as using using the two-tone method which is beyond the scope of this procedure.
 
 
 ### What's Required?
