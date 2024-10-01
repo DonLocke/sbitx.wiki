@@ -33,6 +33,8 @@ cd ~/Downloads && wget https://github.com/drexjj/sbitx-ham-apps/raw/main/v3power
 
 
 ## Procedure
+Tip: Rename your hardware.ini file if you want to save your old settings
+
 1. Connect the wattmeter and dummy load to the sBitx via the BNC jack in the following order: sBitx → wattmeter → dummy load.
 2. Power on the sBitx transceiver.
 3. Download and open the V3 Powercal Editor (see above).
