@@ -29,5 +29,5 @@ cd ~ && git clone https://github.com/drexjj/sbitx.git && cd sbitx && ./update
 * Open terminal and copy/paste this line below.
 
 ```console
-cd ~\sbitx && ./update
+cd #HOME\sbitx && ./update
 ```
