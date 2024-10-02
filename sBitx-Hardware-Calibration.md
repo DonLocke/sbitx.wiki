@@ -12,6 +12,7 @@ f_stop=4000000
 scale=0.0042
 ```
 
+All V3 units shipped from the factory contained a test report. This test report contains values such as idle current, PTT bias, and PEP voltages for each of the tested bands. I will cover this procedure at a later time.
 
 ***
 
@@ -73,3 +74,22 @@ Note: Make small adjustments in the V3 Powercal app and repeat steps 4 and 7 unt
 4. Enter `\txcal` in the text box and do not touch the radio while this is in progress.
 5. Wait until the CW tone stops (there should be one long tone per band).
 7. Close and restart the sBitx app, then test the readings on your wattmeter.
+
+
+
+
+***
+
+Here is an alternative chart for future use. Do not use this chart at this time.
+
+| FREQUENCY | MAX WATTS |
+|----------|----------|
+| 3535    | 25   |
+| 5330.5    | 25   |
+| 7035    | 25   |
+| 10135    | 25   |
+| 14035    | 20   |
+| 18103    | 20   |
+| 21035    | 20   |
+| 24925    | 11   |
+| 28035    | 09   |
