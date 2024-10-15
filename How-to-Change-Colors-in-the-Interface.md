@@ -1,5 +1,7 @@
 You can change the colors of the textual elements in the local and web interface to your liking. Here is a starting point.
 
+You can use this color picker to help choose your colors. [https://rgbcolorpicker.com/0-1](https://rgbcolorpicker.com/0-1)
+
 ### To change the web interface colors:
 
 1. Open **home/pi/sbitx/web/style.css** in a text editor.
@@ -7,7 +9,7 @@ You can change the colors of the textual elements in the local and web interface
 3. Make the changes you want and save then close the file.
 4. Reopen the web link version sBitx
 
-Note: some of colors are in RGB saturation format where 0 is NO color and 1 is 100% color. The format is {RED,GREEN,BLUE}. For example, pure gray is {0.5,0.5,0.5}, pure yellow is {1,1,0}, and pure white is {1,1,1}.
+Note: Some of colors are in "float RGB" saturation format where 0 is NO color and 1 is 100% color. The format is {RED,GREEN,BLUE}. For example, pure gray is {0.5,0.5,0.5}, pure yellow is {1,1,0}, and pure white is {1,1,1}.
 
 
 ### To change the local interface colors:
