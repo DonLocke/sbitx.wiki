@@ -20,24 +20,24 @@ Here is an example of the default color conditions in the file. They are in RGB 
 
 ```console
 float palette[][3] = {
-{1,1,1}, // COLOR_SELECTED_TEXT   WHITE
-{0,1,1}, // COLOR_TEXT   CYAN
-{0.5,0.5,0.5}, //COLOR_TEXT_MUTED   GRAY
-{1,1,0}, // COLOR_SELECTED_BOX   YELLOW
-{0,0,0}, // COLOR_BACKGROUND   BLACK
-{1,1,0}, //COLOR_FREQ   YELLOW
-{1,0,1}, //COLOR_LABEL   MAGENTA
-//spectrum
-{0,0,0}, //SPECTRUM_BACKGROUND   BLACK
-{0.1, 0.1, 0.1}, //SPECTRUM_GRID   DARK GRAY
-{1,1,0}, //SPECTRUM_PLOT   YELLOW
-{0.2,0.2,0.2}, //SPECTRUM_NEEDLE   DARKER GRAY
-{0.5,0.5,0.5}, //COLOR_CONTROL_BOX   GRAY
-{0.2, 0.2, 0.2}, //SPECTRUM_BANDWIDTH   DARKER GRAY
-{0,1,0}, //COLOR_RX__PITCH   GREEN
-{0.1, 0.1, 0.2}, //SELECTED_LINE   DARK BLUE
-{0.1, 0.1, 0.2}, // COLOR_FIELD_SELECTED   DARK BLUE
-{1,0,0}, //COLOR_TX_PITCH   RED
+        {1,1,1}, // COLOR_SELECTED_TEXT   WHITE
+        {0,1,1}, // COLOR_TEXT   CYAN
+        {0.5,0.5,0.5}, //COLOR_TEXT_MUTED   GRAY
+        {1,1,0}, // COLOR_SELECTED_BOX   YELLOW
+        {0,0,0}, // COLOR_BACKGROUND   BLACK
+        {1,1,0}, //COLOR_FREQ   YELLOW
+        {1,0,1}, //COLOR_LABEL   MAGENTA
+        //spectrum
+        {0,0,0}, //SPECTRUM_BACKGROUND   BLACK
+        {0.1, 0.1, 0.1}, //SPECTRUM_GRID   DARK GRAY
+        {1,1,0}, //SPECTRUM_PLOT   YELLOW
+        {0.2,0.2,0.2}, //SPECTRUM_NEEDLE   DARKER GRAY
+        {0.5,0.5,0.5}, //COLOR_CONTROL_BOX   GRAY
+        {0.2, 0.2, 0.2}, //SPECTRUM_BANDWIDTH   DARKER GRAY
+        {0,1,0}, //COLOR_RX__PITCH   GREEN
+        {0.1, 0.1, 0.2}, //SELECTED_LINE   DARK BLUE
+        {0.1, 0.1, 0.2}, // COLOR_FIELD_SELECTED   DARK BLUE
+        {1,0,0}, //COLOR_TX_PITCH   RED
 
 **AND**
 
