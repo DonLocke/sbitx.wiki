@@ -58,7 +58,7 @@ This Wiki will be populated over time so please be patient. The sBitx 64 bit pro
 ### Setup VNC to connect to your sBitx
 [https://github.com/drexjj/sbitx/wiki/Setup-VNC-Viewer](https://github.com/drexjj/sbitx/wiki/Setup-VNC-Viewer)
 
-### Change the colors on the interface
+### Change the colors in the interface
 [https://github.com/drexjj/sbitx/wiki/How-to-Change-Colors-in-the-Interface](https://github.com/drexjj/sbitx/wiki/How-to-Change-Colors-in-the-Interface)
 
 
