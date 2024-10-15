@@ -2,10 +2,10 @@ You can change the colors of the textual elements in the local and web interface
 
 ### To change the web interface colors:
 
-Open **home/pi/sbitx/web/style.css** in a text editor.
-Search for the word "color" then change the values to better suit your needs.
-Make the changes you want and save then close the file.
-Reopen the web link version sBitx
+1. Open **home/pi/sbitx/web/style.css** in a text editor.
+2. Search for the word "color" then change the values to better suit your needs.
+3. Make the changes you want and save then close the file.
+4. Reopen the web link version sBitx
 
 Note: some of colors are in RGB saturation format where 0 is NO color and 1 is 100% color. The format is {RED,GREEN,BLUE}. For example, pure gray is {0.5,0.5,0.5}, pure yellow is {1,1,0}, and pure white is {1,1,1}.
 
@@ -14,9 +14,9 @@ Note: some of colors are in RGB saturation format where 0 is NO color and 1 is 1
 
 Note: This involves a few more steps including recompiling the sBitx binary after modification.
 
-Open **/home/pi/sbitx/sbitx_gtk.c**
-Search for **float palette** and/or **struct font_style font_table**
-Here is an example of the default color conditions in the file. They are in RGB saturation format where 0 is NO color and 1 is 100% color. The format is {RED,GREEN,BLUE}. For example, pure gray is {0.5,0.5,0.5}, pure yellow is {1,1,0}, and pure white is {1,1,1}.
+1. Open **/home/pi/sbitx/sbitx_gtk.c**
+2. Search for **float palette** and/or **struct font_style font_table**
+3. Here is an example of the default color conditions in the file. They are in RGB saturation format where 0 is NO color and 1 is 100% color. The format is {RED,GREEN,BLUE}. For example, pure gray is {0.5,0.5,0.5}, pure yellow is {1,1,0}, and pure white is {1,1,1}.
 
 ```console
 float palette[][3] = {
