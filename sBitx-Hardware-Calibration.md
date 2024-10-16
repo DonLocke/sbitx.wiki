@@ -21,7 +21,7 @@ All V3 units shipped from the factory contained a test report. This test report 
 ***
 ## DE & V3 Model
 
-### This procedure outlines the calibration process of the V3 model and converted models. While not a precise method, it will provide a good starting point. Achieving exact alignment requires additional diagnostic equipment and voltage/current measurements at specific points on the mainboard and using using the two-tone method which is beyond the scope of this procedure.
+### This procedure outlines the calibration process of the V3 model and converted models. While not a precise method, it will provide a good starting point. Achieving exact alignment requires additional diagnostic equipment and voltage/current measurements at specific points on the mainboard and using the two-tone method which is beyond the scope of this procedure.
 
 
 ### What's Required?
