@@ -1,6 +1,6 @@
 There are three sBitx models, available in two hardware configurations. The DE and V2 models feature a 40-watt amplifier using IRFZ24N MOSFETs, while the V3 model features a 25-watt amplifier using IRF510 MOSFETs. At one point, conversion kits were offered to upgrade older models with IRF510 MOSFETs.
 
-The DE model does not support calibration files and must be CAREFULLY set using the PA BIAS.
+The DE version calibration must be manually set when using v3.x software and above.
 
 In the earlier revision of the V2, power calibration was done using a built-in software function called TXCAL. However, this procedure is not compatible with the V3 model or converted units using IRF510 MOSFETs because of the MOSFET and power handling changes.
 
