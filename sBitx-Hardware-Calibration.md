@@ -1,4 +1,4 @@
-### Background
+## Background
 
 There are three sBitx models, available in two hardware configurations. The DE and V2 models feature a 40-watt amplifier using IRFZ24N MOSFETs, while the V3 model features a 25-watt amplifier using IRF510 MOSFETs. At one point, a conversion kit was offered to upgrade the V2 model with IRF510 MOSFETs.
 
@@ -16,7 +16,7 @@ f_stop=4000000
 scale=0.0042
 ```
 
-All V3 units shipped from the factory contained a test report. This test report contains values such as idle current, PTT bias, and PEP voltages for each of the tested bands. I will cover this procedure at a later time.
+All V3 units shipped from the factory contained a test report. This test report contains values such as PTT idle current, bias current, and PEP voltages for each of the tested bands. I will cover this procedure at a later time.
 
 ***
 
