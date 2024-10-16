@@ -1,6 +1,8 @@
 There are three sBitx models, available in two hardware configurations. The DE and V2 models feature a 40-watt amplifier using IRFZ24N MOSFETs, while the V3 model features a 25-watt amplifier using IRF510 MOSFETs. At one point, conversion kits were offered to upgrade older models with IRF510 MOSFETs.
 
-In earlier revisions like the DE and V2, power calibration was done using a built-in software function called TXCAL. However, this procedure is not compatible with the V3 model or converted units using IRF510 MOSFETs because of the MOSFET and power handling changes.
+The DE model does not support calibration files and must be CAREFULLY set using the PA BIAS.
+
+In the earlier revision of the V2, power calibration was done using a built-in software function called TXCAL. However, this procedure is not compatible with the V3 model or converted units using IRF510 MOSFETs because of the MOSFET and power handling changes.
 
 All three models read and store the calibration data in a file named **hw_settings.ini** located in the _**home/pi/sbitx/data**_ folder which is read by the sBitx at every startup of the app. Each band in the file contains values for the frequency range and a scale factor, which compensates for non-linearities in the RF amplifier chain. Essentially, the scale value determines the amount of power the amplifier will output.
 
