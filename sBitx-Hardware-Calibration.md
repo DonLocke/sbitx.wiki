@@ -1,3 +1,5 @@
+### Background
+
 There are three sBitx models, available in two hardware configurations. The DE and V2 models feature a 40-watt amplifier using IRFZ24N MOSFETs, while the V3 model features a 25-watt amplifier using IRF510 MOSFETs. At one point, a conversion kit was offered to upgrade the V2 model with IRF510 MOSFETs.
 
 Power calibration for the DE version can be set with the V3 PowerCal tool when using v3.025 software and above.
@@ -18,7 +20,7 @@ All V3 units shipped from the factory contained a test report. This test report 
 
 ***
 
-### This procedure outlines the calibration process of the V3 model and converted models. While not a precise method, it will provide a good starting point. Achieving exact alignment requires additional diagnostic equipment and measurements at specific test points on the mainboard such as using using the two-tone method which is beyond the scope of this procedure.
+### This procedure outlines the calibration process of the V3 model and converted models. While not a precise method, it will provide a good starting point. Achieving exact alignment requires additional diagnostic equipment and voltage/current measurements at specific points on the mainboard and using using the two-tone method which is beyond the scope of this procedure.
 
 
 ### What's Required?
