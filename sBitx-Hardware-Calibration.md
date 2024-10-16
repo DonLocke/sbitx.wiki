@@ -47,7 +47,7 @@ Tip: Rename your hardware.ini file if you want to save your old settings
 7. Press "Close sBitx" and "Start sBitx" from V3 Powercal Editor, then test the output with the TUNE button again.
 8. Repeat steps 4 through 7 for each frequency listed in the chart below, and remember to press **SAVE** in the V3 Powercal Editor after each adjustment.
 
-Note: Make small adjustments in the V3 Powercal app and repeat steps 4 and 7 until you achieve the desired output. Typically, increasing the scale factor raises the output power unless oversaturation occurs. The best approach is to gradually increase the scale factor until you reach the target power shown in the chart below. If you raise the scale factor too much, you risk overdriving the output, which can reduce MOSFET lifespan and cause spurious emissions. Decrease the scale factor until you notice a 1-watt drop in power, then make very small adjustments increasing the scale value, such as 0.00405 or 0.00406, to fine-tune.
+Note: Make small adjustments in the V3 Powercal app and repeat steps 4 and 7 until you achieve the desired output. Typically, increasing the scale factor raises the output power unless oversaturation occurs. The best approach is to gradually increase the scale factor until you reach the target power shown in the chart below. If you raise the scale factor too much, you risk overdriving the output, which can reduce MOSFET lifespan and cause spurious emissions. Decrease the scale factor until you notice a 1-watt drop in power, then make very small adjustments increasing the scale value, such as 0.0045 or 0.0046, to fine-tune.
 
 
 | FREQUENCY | MAX WATTS |
@@ -80,18 +80,3 @@ Note: Make small adjustments in the V3 Powercal app and repeat steps 4 and 7 unt
 
 
 
-***
-
-Here is a reference chart that you can use for calibration.
-
-| FREQUENCY | MAX WATTS |
-|----------|----------|
-| 3535    | 25   |
-| 5330.5    | 25   |
-| 7035    | 25   |
-| 10135    | 25   |
-| 14035    | 20   |
-| 18103    | 20   |
-| 21035    | 20   |
-| 24925    | 11   |
-| 28035    | 09   |
