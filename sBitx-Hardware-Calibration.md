@@ -52,21 +52,21 @@ Note: Make small adjustments in the V3 Powercal app and repeat steps 4 and 7 unt
 
 | FREQUENCY | MAX WATTS |
 |----------|----------|
-| 3750    | 25   |
+| 3535    | 25   |
 | 5330.5    | 25   |
-| 7150    | 25   |
-| 10125    | 25   |
-| 14175    | 20   |
-| 18118    | 18   |
-| 21225    | 15   |
-| 24940    | 12   |
-| 28850    | 10   |
+| 7035    | 24   |
+| 10135    | 24   |
+| 14035    | 21   |
+| 18035    | 18   |
+| 21035    | 15   |
+| 24895    | 12   |
+| 28035    | 10   |
 
 
 
 ***
 
-### If you are using an unmodified DE or V2, then please follow this procedure. **DO NOT DO THIS ON MODIFIED HARDWARE OR V3 MODELS!**
+### If you are using an unmodified V2, then please follow this procedure. **DO NOT DO THIS ON MODIFIED HARDWARE OR V3 MODELS!**
 
 
 ## Procedure
@@ -82,7 +82,7 @@ Note: Make small adjustments in the V3 Powercal app and repeat steps 4 and 7 unt
 
 ***
 
-Here is an alternative chart for future use. Do not use this chart at this time.
+Here is a reference chart that you can use for calibration.
 
 | FREQUENCY | MAX WATTS |
 |----------|----------|
