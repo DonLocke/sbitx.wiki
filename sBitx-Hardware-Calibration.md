@@ -60,7 +60,7 @@ Note: Make small adjustments in the V3 Powercal app and repeat steps 4 and 7 unt
 | 7035    | 24   |
 | 10135    | 24   |
 | 14035    | 21   |
-| 18035    | 18   |
+| 18068    | 18   |
 | 21035    | 15   |
 | 24895    | 12   |
 | 28035    | 10   |
