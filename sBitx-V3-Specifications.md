@@ -13,7 +13,7 @@ Note: Full output power requires 12.5vdc - 14vdc at 9 amps
 ## Typical Power Output Per Band
 
 * 80m - 25w
-8 60M - 25W
+* 60M - 25W
 * 40m - 25w
 * 30m - 25w
 * 20m - 22w
