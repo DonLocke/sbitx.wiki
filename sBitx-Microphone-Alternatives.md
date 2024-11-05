@@ -34,7 +34,7 @@ Several Baofeng style microphones also work. Just ensure that you have the wirin
 
 The wiring of the mic is  tip=mic, ring=ptt and sleeve=ground.
 
-Plug base  =====|GND|=====|PTT|=====|MIC+|=>  Plug Tip
+Plug Base  =====|GND|=====|PTT|=====|MIC+|=>  Plug Tip
 
 
 
