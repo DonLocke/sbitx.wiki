@@ -30,3 +30,11 @@ The sBitX's port for the microphone is a Tip-Ring-Sleeve 3.5mm jack, supplying g
 
 Some had had success using TIDRadio microphones model TD-HM060 by replacing the 2.5mm TRSS plug with a 3.5mm TRS plug.
 
+Several Baofeng style microphones also work. Just ensure that you have the wiring correct and swap with a 3.5MM TRS plug.
+
+The wiring of the mic is  tip=mic, ring=ptt and sleeve=ground.
+
+To Mic  =====|GND|====|PTT|=====|MIC+|=>  Plug End
+
+
+
