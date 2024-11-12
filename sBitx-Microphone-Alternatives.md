@@ -26,13 +26,13 @@ Native (Raspberry Pi) Bluetooth won't work with a Bluetooth headset, unfortunate
 
 ## What about other hand-mics?
 
-The sBitX's port for the microphone is a Tip-Ring-Sleeve 3.5mm jack, supplying ground on the sleeve, PTT on the ring, and the mic's positive signal on the tip. While a TRS plug is hardly uncommon, there are not actually a lot of radios that use this for mic input. It would be possible to build your own adapter cable, but there's no specific alternate recommendation available at this time.
+The sBitx microphone interface uses a 3.5mm Tip-Ring-Sleeve (TRS) jack, with ground on the sleeve, PTT on the ring, and the mic's positive signal on the tip. Although TRS plugs are fairly common, not many radios use this configuration for mic input. You can create your own adapter cable if needed, but there are currently no direct replacements available at the time of this article.
 
-Some had had success using TIDRadio microphones model TD-HM060 by replacing the 2.5mm TRSS plug with a 3.5mm TRS plug.
+Some had had success using TIDRadio microphones such as model TD-HM060 by replacing the 2.5mm TRSS plug with a 3.5mm TRS plug.
 
-Several Baofeng style microphones also work. Just ensure that you have the wiring correct and swap with a 3.5MM TRS plug.
+Several Baofeng style microphones also work. Just ensure that you have the wiring correct and swap with a 3.5MM TRS plug. You will also want to disconnect the speaker element inside the mic housing.
 
-The wiring of the mic is  tip=mic, ring=ptt and sleeve=ground.
+The wiring of the mic is:  tip=mic+, ring=ptt and sleeve=ground.
 
 Plug Base  =====|GND|=====|PTT|=====|MIC+|=>  Plug Tip
 
