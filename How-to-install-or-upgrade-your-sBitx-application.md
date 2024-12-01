@@ -1,4 +1,4 @@
-This procedure identifies the installation and upgrade process to use the optimized, sBitx application on your transceiver.
+This procedure identifies the reinstallation and upgrade process to use the optimized, 64 bit, sBitx application on your transceiver. You must have the 64 bit sBitx Raspberry Pi image installed on your system first.
 
 
 ### What's required?
@@ -17,7 +17,7 @@ This procedure identifies the installation and upgrade process to use the optimi
 * Open terminal and copy/paste this line below.
 
 ```console
-cd $HOME && git clone https://github.com/drexjj/sbitx.git && cd sbitx && ./update
+cd $HOME && rm -rf sbitx && cd $HOME && git clone https://github.com/drexjj/sbitx.git && cd sbitx && ./update
 ```
 
 
