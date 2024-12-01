@@ -19,7 +19,7 @@ This Wiki will be populated over time so please be patient. The sBitx 64 bit pro
 ## Saving Your Configuration Files
 [https://github.com/drexjj/sbitx/wiki/How-to-save-your-configuration-files](https://github.com/drexjj/sbitx/wiki/How-to-save-your-configuration-files)
 
-## First Time Installation Or Upgrade To The Preconfigured 64 Bit sBitx Platform
+## Reinstallation Or Upgrade To The Preconfigured 64 Bit sBitx Platform
 [https://github.com/drexjj/sbitx/wiki/How-to-install-or-upgrade-your-sBitx-application](https://github.com/drexjj/sbitx/wiki/How-to-install-or-upgrade-your-sBitx-application)
 
 ## Try The Preconfigured 64 Bit sBitx Platform Via USB Drive Or Install Without Opening The Case
