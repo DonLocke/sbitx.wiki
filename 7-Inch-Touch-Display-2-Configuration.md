@@ -7,7 +7,7 @@ The new display offers a higher resolution 720 × 1280 so 3rd party apps can be 
 There are some caveats of the display that we've overcome.
 * It is not a drop-in direct replacement.
     * The physical dimensions of the display do not fit the housing or mounting points because it it taller top to bottom and narrower side to side.
-    * The dev team created a new display bezel that can be 3D printed to house the new display. We will provide the STL files soon.
+    * The dev team created a new display bezel that can be 3D printed to house the new display. STL files are available on our Discord server.
 * The screen's resolution means that the touch surface and icons are more precise.
     * Most of this can be adjusted by changing the desktop interface settings to a larger font.
 * The Pi4/Pi5 must be updated with newer software to add the new overlay.
