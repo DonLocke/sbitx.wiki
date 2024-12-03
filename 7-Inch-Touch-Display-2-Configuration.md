@@ -9,12 +9,13 @@ There are some caveats of the display that we've overcome.
     * The physical dimensions of the display do not fit the housing or mounting points because it it taller top to bottom and narrower side to side.
     * The dev team created a new display bezel that can be 3D printed to house the new display. We will provide the STL files soon.
 * The screen's resolution means that the touch surface and icons are more precise.
-    * Most of this can be overcome by changing the desktop interface settings to a larger font.
+    * Most of this can be adjusted by changing the desktop interface settings to a larger font.
 * The Pi4/Pi5 must be updated with newer software to add the new overlay.
-    * We've come up with the magic settings to update your system configuration to accept both the old and new display.
+    * We've come up with the magic settings to update your system configuration to accept both the old and new display. See below.
 * The existing screen brightness app does not work.
     * A new app for Toolbox is in the process of being created.
 * The power connector needs to be cut and soldered to the existing wires.
+    * The power connector can be cut and directly soldered to the existing connector. Please note the polarity. Black is ground and Brown is positive.
 
 
 ### Step 1 - Updating the Raspberry Pi.
