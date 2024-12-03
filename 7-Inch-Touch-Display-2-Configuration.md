@@ -5,7 +5,7 @@ This display has some advantages over the existing display in the sBitx DE to V3
 The new display offers a higher resolution 720 × 1280 so 3rd party apps can be viewed on the screen much easier such as WSJTX and JTDX.
 
 There are some caveats of the display that we've overcome.
-* It is not a drop-in direct replacement
+* It is not a drop-in direct replacement.
     * The physical dimensions of the display do not fit the housing or mounting points because it it taller top to bottom and narrower side to side.
     * The dev team created a new display bezel that can be 3D printed to house the new display. We will provide the STL files soon.
 * The screen's resolution means that the touch surface and icons are more precise.
