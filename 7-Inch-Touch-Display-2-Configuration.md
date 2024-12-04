@@ -18,13 +18,13 @@ There are some caveats of the display that we've overcome.
     * The power connector can be cut and directly soldered to the existing connector. Please note the polarity. Black is ground and Brown is positive.
 
 
-**Please note that all preconfigured, 64 bit sBitx Pi images after v3.1 BTS will include these changes automatically.**
+**Please note that all preconfigured, 64 bit sBitx Pi images after v3.1 BTS will include most these changes automatically.**
 
 
 ### Step 1 - Updating the Raspberry Pi.
 
 ```console
-sudo apt upgrade && sudo apt upgrade -y
+sudo apt update && sudo apt upgrade -y
 sudo rpi-update
 sudo reboot
 ```
