@@ -52,7 +52,7 @@ Reboot your system
 
 ### Step 3 - Update the touchscreen orientation
 
-* Go into the screen configuration application and set the DSI-1 orientation to LEFT
+* Go into the screen configuration application and set the DSI-1 (or DSI-2 on Pi5) orientation to LEFT
 * Click touchscreen and press the 10-005d Goodix Capacitive Touchscreen*
 * Click Apply
 
