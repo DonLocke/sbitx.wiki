@@ -1,4 +1,4 @@
-Raspberry Pi finally released a new, upgraded version of the 7 inch Touch Display named Touch Display 2.  [https://www.raspberrypi.com/products/touch-display-2/](https://www.raspberrypi.com/products/touch-display-2/)
+Raspberry Pi finally released an upgraded version of the 7 inch Touch Display named Touch Display 2.  [https://www.raspberrypi.com/products/touch-display-2/](https://www.raspberrypi.com/products/touch-display-2/)
 
 This display has some advantages over the existing display in the sBitx DE to V3.
 
@@ -16,6 +16,9 @@ There are some caveats of the display that we've overcome.
     * A new app for Toolbox is in the process of being created.
 * The power connector needs to be cut and soldered to the existing wires.
     * The power connector can be cut and directly soldered to the existing connector. Please note the polarity. Black is ground and Brown is positive.
+
+
+**Please note that all preconfigured, 64 bit sBitx Pi images after v3.1 BTS will include these changes automatically.**
 
 
 ### Step 1 - Updating the Raspberry Pi.
