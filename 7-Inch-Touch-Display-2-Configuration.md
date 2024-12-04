@@ -25,6 +25,7 @@ There are some caveats of the display that we've overcome.
 
 ```console
 sudo apt update && sudo apt upgrade -y
+sudo apt dist-upgrade
 sudo rpi-update
 sudo reboot
 ```
