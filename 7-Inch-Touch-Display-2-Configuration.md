@@ -47,7 +47,6 @@ Add this below it
 
 ```console
 # 7-Inch Touch Display 2
-dtoverlay=vc4-kms-v3d,noaudio
 dtoverlay=vc4-kms-dsi-ili9881-7inch,rotation=270,swapxy,invy
 ```
 
