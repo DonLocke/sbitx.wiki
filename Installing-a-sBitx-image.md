@@ -13,6 +13,9 @@ Installing a Raspberry Pi image to your sBitx is required when you want to resto
 * Phillips screwdriver
 
 
+## Alternative Installation
+Note: An alternative to opening the case can be viewed at [https://github.com/drexjj/sbitx/wiki/How-to-Boot-From-USB](https://github.com/drexjj/sbitx/wiki/How-to-Boot-From-USB) and [https://github.com/drexjj/sbitx/wiki/Flash-the-Internal-SD-Card-from-a-USB-Drive-using-SD-Card-Copier](https://github.com/drexjj/sbitx/wiki/Flash-the-Internal-SD-Card-from-a-USB-Drive-using-SD-Card-Copier)
+
 
 
 ## Procedure
@@ -25,7 +28,7 @@ Choose one of the following tools and install it on your computer:
 
 
 ### Prepare the SD Card or USB Drive
-Insert the SD card into your card reader and connect it to your computer. Make sure the SD card or USB drive is detected and properly recognized by the system.
+Insert the SD card into your card reader (or USB drive) and connect it to your computer. Make sure the SD card or USB drive is detected and properly recognized by the system.
 
 ### Write the .img.xz File to the SD Card or USB Drive
 
