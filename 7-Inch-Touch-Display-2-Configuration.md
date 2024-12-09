@@ -36,7 +36,7 @@ sudo reboot
 sudo nano /boot/firmware/config.txt
 ```
 
-Find this line and change fmks to kms
+Find this line and change fkms to kms
 
 ```console
 # Enable DRM VC4 V3D driver
