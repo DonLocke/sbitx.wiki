@@ -5,7 +5,7 @@ Installing a Raspberry Pi image to your sBitx is required when you want to resto
 ### What's required?
 * A Windows, Mac, or Linux computer
 * A 32GB or larger SD card (such as the one you removed from the sBitx - Make a backup first!)
-* A SD card reader
+* A SD card reader or USB drive
 * The file that you want to install such as the one that can be downloaded here [https://github.com/drexjj/sbitx/releases/tag/sBitx-42-64b-Prod](https://github.com/drexjj/sbitx/releases/tag/sBitx-42-64b-Prod)
 * A utility to write the image to the SD card (e.g., Raspberry Pi Imager or Balena Etcher)
 * sBitx
@@ -24,10 +24,10 @@ Choose one of the following tools and install it on your computer:
 * Balena Etcher: Download here [https://etcher.balena.io/#download-etcher](https://etcher.balena.io/#download-etcher)
 
 
-### Prepare the SD Card
-Insert the SD card into your card reader and connect it to your computer. Make sure the SD card is detected and properly recognized by the system.
+### Prepare the SD Card or USB Drive
+Insert the SD card into your card reader and connect it to your computer. Make sure the SD card or USB drive is detected and properly recognized by the system.
 
-### Write the .img.xz File to the SD Card
+### Write the .img.xz File to the SD Card or USB Drive
 
 
 Some people have reported that writing the img.xz file is throwing errors. You can extract or unzip the file and save the **sb64p3.img** file. Then use the sb64p3.img file with your preferred imager tool below.
@@ -41,7 +41,7 @@ _**Using Raspberry Pi Imager**_
 * Browse to and select the **sb64p3.img.xz** file you downloaded.
 * Click on "Choose Storage" and select your SD card from the list.
 * Click "Write" to start the process.
-* Wait for the process to complete, then safely eject the SD card.
+* Wait for the process to complete, then safely eject the SD card or USB drive.
 
 
 
@@ -51,21 +51,21 @@ _**Using Balena Etcher:**_
 * Click "Flash from file" and select the **sb64p3.img.xz** file.
 * Click "Select target" and choose your SD card.
 * Click "Flash" to start the writing process.
-* Wait for the process to complete, then safely eject the SD card.
+* Wait for the process to complete, then safely eject the SD card or USB drive.
 
 
 
 _**Tips:**_
-Ensure the SD card has enough capacity for the image.
+Ensure the SD card or USB drive has enough capacity for the image.
 Backup any important data on the SD card before writing the image, as this process will erase all existing data.
 Make sure to safely eject the SD card after the writing process to prevent data corruption.
 
 
 
 _**Troubleshooting:**_
-If the SD card is not recognized, try using a different card reader or USB port.
+If the SD card or USB drive is not recognized, try using a different card reader or USB port.
 Ensure that the .img file is not corrupted by verifying its checksum (if provided by the source).
-Once the SD card is prepared with the image, insert it into your Raspberry Pi, power it on, and it should boot from the newly written image.
+Once the SD card or USB drive is prepared with the image, insert it into your Raspberry Pi, power it on, and it should boot from the newly written image.
 
 
 
