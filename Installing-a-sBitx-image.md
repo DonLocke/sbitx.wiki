@@ -30,7 +30,7 @@ Insert the SD card into your card reader and connect it to your computer. Make s
 ### Write the .img.xz File to the SD Card
 
 
-Some people have reported that writing the img.xz file is throwing errors. You can extract or unzip the file and save the **sb64p2.img** file. Then use the sb64p2.img file with your preferred imager tool below.
+Some people have reported that writing the img.xz file is throwing errors. You can extract or unzip the file and save the **sb64p3.img** file. Then use the sb64p3.img file with your preferred imager tool below.
 
 
 _**Using Raspberry Pi Imager**_
@@ -38,7 +38,7 @@ _**Using Raspberry Pi Imager**_
 * Open Raspberry Pi Imager.
 * Do not choose anything for the Raspberry Pi Device section!
 * Click on "Choose OS" and select "Use custom" at the bottom.
-* Browse to and select the **sb64p2.img.xz** file you downloaded.
+* Browse to and select the **sb64p3.img.xz** file you downloaded.
 * Click on "Choose Storage" and select your SD card from the list.
 * Click "Write" to start the process.
 * Wait for the process to complete, then safely eject the SD card.
@@ -48,7 +48,7 @@ _**Using Raspberry Pi Imager**_
 _**Using Balena Etcher:**_
 
 * Open Balena Etcher.
-* Click "Flash from file" and select the **sb64p2.img.xz** file.
+* Click "Flash from file" and select the **sb64p3.img.xz** file.
 * Click "Select target" and choose your SD card.
 * Click "Flash" to start the writing process.
 * Wait for the process to complete, then safely eject the SD card.
