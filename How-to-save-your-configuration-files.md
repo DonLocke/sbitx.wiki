@@ -21,24 +21,28 @@ Backing up your configuration files will save a lot of headaches and time when c
 * Located in _/home/pi/sbitx/web_
 
 
-These file can be backed up manually until I update the EZData utility.
+***
+
+These files below can be backed up manually until I update the EZData utility.
+
+
 **"filename".wav**
 * Voice Recording files used with Voice Recorder
 * Located in _/home/pi/sBITX-toolbox/data_
 
-**"wsjtx_log.adi**
+**wsjtx_log.adi**
 * WSJTX QSO Log
 * Located in _/home/pi/.local/share/WSJT-X_
 
-**"js8call_log.adi**
+**js8call_log.adi**
 * JS8Call QSO Log
 * Located in _/home/pi/.local/share/JS8Call_
 
-**"logbook.adif**
+**logbook.adif**
 * fldigi QSO Log
 * Located in _/home/pi/.fldigi/logs_
 
-**"wsjtx_log.adi**
+**wsjtx_log.adi**
 * JTDX QSO Log
 * Located in _/home/pi/.local/share/JTDX_
 
