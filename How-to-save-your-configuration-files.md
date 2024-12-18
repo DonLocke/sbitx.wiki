@@ -1,6 +1,8 @@
 Backing up your configuration files will save a lot of headaches and time when changing/reloading/upgrading your sBitx operating system.
 
 
+***
+
 ### Files, Purpose, and Location
 **hw_settings.ini**
 * Power output calibration data that is unique to each sBitx mainboard.
@@ -19,6 +21,31 @@ Backing up your configuration files will save a lot of headaches and time when c
 * Located in _/home/pi/sbitx/web_
 
 
+These file can be backed up manually until I update the EZData utility.
+**"filename".wav**
+* Voice Recording files used with Voice Recorder
+* Located in _/home/pi/sBITX-toolbox/data_
+
+**"wsjtx_log.adi**
+* WSJTX QSO Log
+* Located in _/home/pi/.local/share/WSJT-X_
+
+**"js8call_log.adi**
+* JS8Call QSO Log
+* Located in _/home/pi/.local/share/JS8Call_
+
+**"logbook.adif**
+* fldigi QSO Log
+* Located in _/home/pi/.fldigi/logs_
+
+**"wsjtx_log.adi**
+* JTDX QSO Log
+* Located in _/home/pi/.local/share/JTDX_
+
+
+
+***
+
 ### What's required?
 * A USB storage drive 1GB or larger
 * USB mouse
@@ -27,7 +54,7 @@ Backing up your configuration files will save a lot of headaches and time when c
 
 ### Procedure
 
-These files can be backed up easily by using the sBitx-Toolbox application called EZ Data.
+Some of files can be backed up easily by using the sBitx-Toolbox application called EZ Data.
 
 1. Power on the sBitx
 2. Insert your USB storage drive into an open port on the sBitx
