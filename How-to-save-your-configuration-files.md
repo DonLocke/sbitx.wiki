@@ -42,6 +42,11 @@ These files below can be backed up manually until I update the EZData utility.
 * fldigi QSO Log
 * Located in _/home/pi/.fldigi/logs_
 
+**macros.mdf**
+* fldigi Macros
+* Located in _/home/pi/.fldigi/macros_
+
+
 **wsjtx_log.adi**
 * JTDX QSO Log
 * Located in _/home/pi/.local/share/JTDX_
