@@ -4,21 +4,21 @@ Backing up your configuration files will save a lot of headaches and time when c
 ***
 
 ### Files, Purpose, and Location
-**hw_settings.ini**
-* Power output calibration data that is unique to each sBitx mainboard.
-* Located in _/home/pi/sbitx/data_
+* **hw_settings.ini**
+  * Power output calibration data that is unique to each sBitx mainboard.
+  * Located in _/home/pi/sbitx/data_
 
-**user_settings.ini**
-* Callsign and bandstacking frequency data
-* Located in _/home/pi/sbitx/data_
+* **user_settings.ini**
+  * Callsign and bandstacking frequency data
+  * Located in _/home/pi/sbitx/data_
 
-**sbitx.db**
-* QSO logs
-* Located in _/home/pi/sbitx/data_
+* **sbitx.db**
+  * QSO logs
+  * Located in _/home/pi/sbitx/data_
 
-**"filename".mc**
-* Macros such as those used in FT8 and CW modes
-* Located in _/home/pi/sbitx/web_
+* **"filename".mc**
+  * Macros such as those used in FT8 and CW modes
+  * Located in _/home/pi/sbitx/web_
 
 
 ***
@@ -26,30 +26,30 @@ Backing up your configuration files will save a lot of headaches and time when c
 These files below can be backed up manually until I update the EZData utility.
 
 
-**"filename".wav**
-* Voice Recording files used with Voice Recorder
-* Located in _/home/pi/sBITX-toolbox/data_
+* **"filename".wav**
+  * Voice Recording files used with Voice Recorder
+  * Located in _/home/pi/sBITX-toolbox/data_
 
-**wsjtx_log.adi**
-* WSJTX QSO Log
-* Located in _/home/pi/.local/share/WSJT-X_
+* **wsjtx_log.adi**
+  * WSJTX QSO Log
+  * Located in _/home/pi/.local/share/WSJT-X_
 
-**js8call_log.adi**
-* JS8Call QSO Log
-* Located in _/home/pi/.local/share/JS8Call_
+* **js8call_log.adi**
+  * JS8Call QSO Log
+  * Located in _/home/pi/.local/share/JS8Call_
 
-**logbook.adif**
-* fldigi QSO Log
-* Located in _/home/pi/.fldigi/logs_
+* **logbook.adif**
+  * fldigi QSO Log
+  * Located in _/home/pi/.fldigi/logs_
 
-**macros.mdf**
-* fldigi Macros
-* Located in _/home/pi/.fldigi/macros_
+* **macros.mdf**
+  * fldigi Macros
+  * Located in _/home/pi/.fldigi/macros_
 
 
-**wsjtx_log.adi**
-* JTDX QSO Log
-* Located in _/home/pi/.local/share/JTDX_
+* **wsjtx_log.adi**
+  * JTDX QSO Log
+  * Located in _/home/pi/.local/share/JTDX_
 
 
 
