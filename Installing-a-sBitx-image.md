@@ -35,6 +35,8 @@ Insert the SD card into your card reader (or USB drive) and connect it to your c
 
 **You must extract or unzip **sb64p3.img** from the sb64p3.img,xz file. Then use the sb64p3.img file with your preferred imager tool below.**
 
+Videos on using 7Zip [https://www.youtube.com/watch?v=nbqRj-svEAc](https://www.youtube.com/watch?v=nbqRj-svEAc) and [https://www.youtube.com/watch?v=N544dKhjVT8](https://www.youtube.com/watch?v=N544dKhjVT8)
+
 
 _**Using Raspberry Pi Imager**_
 
