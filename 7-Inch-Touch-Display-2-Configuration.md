@@ -13,7 +13,7 @@ There are some caveats of the display that we've overcome.
 * The Pi4/Pi5 must be updated with newer software to add the new overlay.
     * We've come up with the magic settings to update your system configuration to accept both the old and new display. See below.
 * The existing screen brightness app does not work.
-    * A new app for Toolbox is in the process of being created.
+    * A new app is now available on the 64bit ELF image.
 * The power connector needs to be cut and soldered to the existing wires.
     * The power connector can be cut and directly soldered to the existing connector. Please note the polarity. Black is ground and Brown is positive.
 
