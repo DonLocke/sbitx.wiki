@@ -4,7 +4,7 @@
 Here you will find some common questions answered and procedures to ensure that you are on your way to enjoy the new features and performance of the sBitx transceiver.
 
 
-This Wiki will be populated over time so please be patient. The sBitx 64 bit project is not affiliated with HF Signals; rather it is developed, enhanced, and supported by W9JES, W2JON, N1QM, OZ7BX, and KF7YDU.
+This Wiki will be populated over time so please be patient. The sBitx 64 bit project is not affiliated with HF Signals; rather it is developed, enhanced, and supported by W9JES, W2JON, N1QM, OZ7BX, W4WHL, and KF7YDU.
 
 
 ## Need Help Or Want To Contribute?
