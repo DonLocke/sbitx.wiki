@@ -31,8 +31,8 @@ Here is the start of sBitx controls and their functions. It is a work in progres
 - **SENT/RECV/EXCH/NR**: Displays signal report and exchange details.
 - **SAVE**: Saves log entry in the sBitx log.
 - **WIPE**: Clears log entry from the screen only.
-- **QRZ**: Queries call in the CALL filed on QRZ via a web browser.
-- **LOG**: Opens logbook.
+- **QRZ**: Queries call in the CALL field on QRZ via a web browser.
+- **LOG**: Opens the sBitx logbook.
 
 ### **Transmit & Receive Controls**
 - **TX**: Activates transmit mode.
