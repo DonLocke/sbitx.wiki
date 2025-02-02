@@ -27,11 +27,11 @@ Here is the start of sBitx controls and their functions. It is a work in progres
 - **AUDIO**: Adjusts the audio level and settings.
 
 ### **QSO Logging Controls**
-- **CALL**: Displays call-related information.
+- **CALL**: Callsign of station in your QSO.
 - **SENT/RECV/EXCH/NR**: Displays signal report and exchange details.
-- **SAVE**: Saves log entry.
-- **WIPE**: Clears log entry.
-- **QRZ**: Queries call sign database.
+- **SAVE**: Saves log entry in the sBitx log.
+- **WIPE**: Clears log entry from the screen only.
+- **QRZ**: Queries call in the CALL filed on QRZ via a web browser.
 - **LOG**: Opens logbook.
 
 ### **Transmit & Receive Controls**
@@ -49,7 +49,7 @@ Here is the start of sBitx controls and their functions. It is a work in progres
 ### **Audio Filters & Noise Reduction**
 - **NOTCH**: Toggles the notch filter to suppress interference (ON/OFF).
 - **NFREQ**: Adjusts the notch filter frequency setting [60-3000].
-- **BNDWTH**: Adjusts the notch width in hz [60-1000].
+- **BNDWTH**: Adjusts the notch width in Hz [60-1000].
 - **DSP**: Toggles digital signal processing (ON/OFF).
 - **ANR**: Toggles automatic noise reduction (ON/OFF).
 - **BFO**: Adjusts the beat frequency oscillator to move internally generated birdies out of the receive passband [0-off, -3000 to 3000].
