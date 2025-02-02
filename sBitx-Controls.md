@@ -64,3 +64,14 @@ Here is the start of sBitx controls and their functions. It is a work in progres
 - **SPECT**: Adjusts the spectrum display mode (FULL/NORMAL).
 - **VFOLK**: Toggles variable frequency offset lock (ON/OFF).
 - **KBD**: Toggles the in-app keyboard input (ON/OFF).
+
+# Menu 2
+### **Waterfall & Scope Settings**
+- **WFMIN**: Sets the minimum intensity level for the waterfall display [0-200, 100 default].
+- **WFMAX**: Sets the maximum intensity level for the waterfall display [0-200, 100 default].
+- **WFSPD**: Adjusts the waterfall speed [20-150].
+- **SCOPEGAIN**: Adjusts the intensity level for the bandscope display [1-25].
+- **SCOPESIZE**: Adjusts the size of the bandscope display [50-150].
+- **SCOPEAVG**: Sets the averaging level for the bandscope display [1-15].
+- **INTENSITY**: Adjusts the intensity of the bandscope display [1-10].
+
