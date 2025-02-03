@@ -64,6 +64,7 @@ Here is the start of sBitx controls and their functions. It is a work in progres
 - **SPECT**: Adjusts the spectrum display mode (FULL/NORMAL).
 - **VFOLK**: Toggles variable frequency offset lock (ON/OFF).
 - **KBD**: Toggles the in-app keyboard input (ON/OFF).
+- **ePTT**: Enables or disables the external PTT trigger [ON/OFF]. Requires QRO module from DuceRF.
 
 # Menu 2
 ### **Waterfall & Scope Settings**
@@ -75,3 +76,8 @@ Here is the start of sBitx controls and their functions. It is a work in progres
 - **SCOPEAVG**: Sets the averaging level for the bandscope display [1-15].
 - **INTENSITY**: Adjusts the intensity of the bandscope display [1-10].
 
+# Options
+These options are available with a command string entered in the textbox console. You may need additional hardware for full functionality.
+- **\epttopt on**: Enables or disables the external PTT trigger control in Menu 1.
+- **\bstackposopt on**: Enables Indicators for the 4 last used frequencies in each band.
+- **\smeteropt on**: Enables the experimental S-Meter based off IF audio gain level. Is calibrated to IF setting 52.
