@@ -22,8 +22,8 @@ This Wiki will be populated over time so please be patient. The sBitx 64 bit pro
 * [[sBitx Controls|sBitx-Main-Screen]]
 
 ## Tips & Modifications
-* [[Microphone Element|sBitx-Microphone-Alternatives]]
-* [[V3 Calibration|sBitx-Hardware-Calibration]]
+* [[Microphone Alternatives|sBitx-Microphone-Alternatives]]
+* [[Hardware Calibration|sBitx-Hardware-Calibration]]
 * [[Start sBitx Toolbox On Boot|Start-sbitx-toolbox-on-boot-up]]
 * [[Change The Mouse Pointer|How-to-change-the-mouse-pointer]]
 * [[CW Decoding Tips|CW-Decoding-Tips]]
