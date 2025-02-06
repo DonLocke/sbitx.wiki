@@ -15,8 +15,8 @@
     * [[sBitx V3 Specifications|sBitx-V3-Specifications]]
     * [[sBitx Controls|sBitx-Main-Screen]]
 * Tips & Modifications
-    * [[Microphone Element|sBitx-Microphone-Alternatives]]
-    * [[V3 Calibration|sBitx-Hardware-Calibration]]
+    * [[Microphone Alternatives|sBitx-Microphone-Alternatives]]
+    * [[Calibration|sBitx-Hardware-Calibration]]
     * [[Start sBitx Toolbox On Boot|Start-sbitx-toolbox-on-boot-up]]
     * [[Change The Mouse Pointer|How-to-change-the-mouse-pointer]]
     * [[CW Decoding Tips|CW-Decoding-Tips]]
