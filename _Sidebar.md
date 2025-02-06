@@ -23,6 +23,7 @@
     * [[Using XDX Cluster|Xdx-DX-Cluster]]
     * [[Setup VNC to connect to your sBitx|Setup-VNC-Viewer]]
     * [[Change the colors in the interface|How-to-Change-Colors-in-the-Interface]]
+    * [[Built-in Display Upgrade|Built-in-Display-Upgrade]]
 * Troubleshooting
     * [[Join our Discord|Additional-Resources]]
     * [[Language Change Causes No Output RF|No-Power-Output]]
