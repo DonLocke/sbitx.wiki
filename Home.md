@@ -1,70 +1,35 @@
 # Welcome to the sBitx 64 Bit project Wiki.
-
-
 Here you will find some common questions answered and procedures to ensure that you are on your way to enjoy the new features and performance of the sBitx transceiver.
-
 
 This Wiki will be populated over time so please be patient. The sBitx 64 bit project is not affiliated with HF Signals; rather it is developed, enhanced, and supported by W9JES, W2JON, N1QM, OZ7BX, W4WHL, and KF7YDU.
 
+#### [[Need Help or Want to Contribute?|Additional-Resources]]
 
-## Need Help Or Want To Contribute?
-[https://github.com/drexjj/sbitx/wiki/Additional-Resources](https://github.com/drexjj/sbitx/wiki/Additional-Resources)
+## Installation & Backups
+* [[How to Backup Your Entire SD Card|How-to-backup-your-SD-Card]]
+* [[Saving Your Configuration Files|How-to-save-your-configuration-files]]
+* [[Try the Preconfigured 64 Bit sBitx Platform via USB Drive|How-to-Boot-From-USB]]
+* [[Install the Preconfigured 64 Bit sBitx Platform via USB Drive|Flash-the-Internal-SD-Card-from-a-USB-Drive-using-SD-Card-Copier]]
+* [[Reinstallation or Upgrade to the Preconfigured 64 Bit sBitx Platform|How-to-install-or-upgrade-your-sBitx-application]]
 
-## sBitx V3 Specifications
-[https://github.com/drexjj/sbitx/wiki/sBitx-V3-Specifications](https://github.com/drexjj/sbitx/wiki/sBitx-V3-Specifications)
+## Upgrading the Internal SD Card & Pi Overview
+* [[Raspberry Pi Images|Raspberry-Pi-images]]
+* [[Installing a sBitx Image|Installing-a-sBitx-image]]
+* [[sBitx Disassembly|sBitx-Disassembly]]
 
-## How to Backup Your Entire SD Card
-[https://github.com/drexjj/sbitx/wiki/How-to-backup-your-SD-Card](https://github.com/drexjj/sbitx/wiki/How-to-backup-your-SD-Card)
-
-## Saving Your Configuration Files
-[https://github.com/drexjj/sbitx/wiki/How-to-save-your-configuration-files](https://github.com/drexjj/sbitx/wiki/How-to-save-your-configuration-files)
-
-## Reinstallation Or Upgrade To The Preconfigured 64 Bit sBitx Platform
-[https://github.com/drexjj/sbitx/wiki/How-to-install-or-upgrade-your-sBitx-application](https://github.com/drexjj/sbitx/wiki/How-to-install-or-upgrade-your-sBitx-application)
-
-## Try The Preconfigured 64 Bit sBitx Platform Via USB Drive Or Install Without Opening The Case
-[https://github.com/drexjj/sbitx/wiki/How-to-Boot-From-USB](https://github.com/drexjj/sbitx/wiki/How-to-Boot-From-USB)
-
-[https://github.com/drexjj/sbitx/wiki/Flash-the-Internal-SD-Card-from-a-USB-Drive-using-SD-Card-Copier](https://github.com/drexjj/sbitx/wiki/Flash-the-Internal-SD-Card-from-a-USB-Drive-using-SD-Card-Copier)
-
-
-## Upgrading The Internal SD Card & Pi Overview
-[https://github.com/drexjj/sbitx/wiki/Raspberry-Pi-images](https://github.com/drexjj/sbitx/wiki/Raspberry-Pi-images)
-
-[https://github.com/drexjj/sbitx/wiki/Installing-a-sBitx-image](https://github.com/drexjj/sbitx/wiki/Installing-a-sBitx-image)
-
-[https://github.com/drexjj/sbitx/wiki/sBitx-Disassembly](https://github.com/drexjj/sbitx/wiki/sBitx-Disassembly)
-
+## Information & Usage
+* [[sBitx V3 Specifications|sBitx-V3-Specifications]]
+* [[sBitx Controls|sBitx-Main-Screen]]
 
 ## Tips & Modifications
-### Microphone Element
-[https://github.com/drexjj/sbitx/wiki/sBitx-Microphone-Alternatives](https://github.com/drexjj/sbitx/wiki/sBitx-Microphone-Alternatives)
-
-### V3 Calibration
-[https://github.com/drexjj/sbitx/wiki/sBitx-Hardware-Calibration](https://github.com/drexjj/sbitx/wiki/sBitx-Hardware-Calibration)
-
-### Start sBitx Toolbox On Boot
-[https://github.com/drexjj/sbitx/wiki/Start-sbitx%E2%80%90toolbox-on-boot-up](https://github.com/drexjj/sbitx/wiki/Start-sbitx%E2%80%90toolbox-on-boot-up)
-
-### Change The Mouse Pointer
-[https://github.com/drexjj/sbitx/wiki/How-to-change-the-mouse-pointer](https://github.com/drexjj/sbitx/wiki/How-to-change-the-mouse-pointer)
-
-### CW Decoding Tips
-[https://github.com/drexjj/sbitx/wiki/CW-Decoding-Tips](https://github.com/drexjj/sbitx/wiki/CW-Decoding-Tips)
-
-### Using XDX Cluster
-[https://github.com/drexjj/sbitx/wiki/Xdx-DX-Cluster](https://github.com/drexjj/sbitx/wiki/Xdx-DX-Cluster)
-
-### Setup VNC to connect to your sBitx
-[https://github.com/drexjj/sbitx/wiki/Setup-VNC-Viewer](https://github.com/drexjj/sbitx/wiki/Setup-VNC-Viewer)
-
-### Change the colors in the interface
-[https://github.com/drexjj/sbitx/wiki/How-to-Change-Colors-in-the-Interface](https://github.com/drexjj/sbitx/wiki/How-to-Change-Colors-in-the-Interface)
-
+* [[Microphone Element|sBitx-Microphone-Alternatives]]
+* [[V3 Calibration|sBitx-Hardware-Calibration]]
+* [[Start sBitx Toolbox On Boot|Start-sbitx-toolbox-on-boot-up]]
+* [[Change The Mouse Pointer|How-to-change-the-mouse-pointer]]
+* [[CW Decoding Tips|CW-Decoding-Tips]]
+* [[Using XDX Cluster|Xdx-DX-Cluster]]
+* [[Setup VNC to connect to your sBitx|Setup-VNC-Viewer]]
+* [[Change the colors in the interface|How-to-Change-Colors-in-the-Interface]]
 
 ## Troubleshooting
-
-### Language Change Causes No Output RF
-[https://github.com/drexjj/sbitx/wiki/No-Power-Output](https://github.com/drexjj/sbitx/wiki/No-Power-Output)
-
-
+* [[Language Change Causes No Output RF|No-Power-Output]]
