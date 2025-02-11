@@ -1,5 +1,5 @@
 # Controls
-![Image](https://github.com/drexjj/sbitx/blob/main/docs/Wiki-Resources/sBitx-Display_Guide-v4.301.png)
+![Image](https://github.com/drexjj/sbitx/blob/main/docs/Wiki-Resources/sBitx-CW_Controls_Guide-v4.301.png)
 
 ## 1: Escape
 *TODO: What does this do*
