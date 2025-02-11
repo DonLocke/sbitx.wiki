@@ -116,7 +116,7 @@ Adjusts the gain, you want to adjust this so that band noise is just above the b
 *<p align="center">For display controls see [[sBitx Menu 2|sBitx-Menu#Menu-2]]</p>*
 
 ### 10.1: Console
-The main text display, can be shown or hidden with then `?` setting, see [[Menu Controls|sBitx-Menu]].
+The main text display, can be shown or hidden with the [[Spectrum Display|sBitx-Menu#18-spectrum-display]] setting on certain modes.
 On startup, it will display your current version of the sBitx software, your callsign, gridsquare, and whether RTC (Real-time Clock) is detected.
 During operation it will show different information based on your selected [Mode](#2-mode), alerts when recording is started or stopped, and when a log entry is saved.
 

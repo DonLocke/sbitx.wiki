@@ -41,15 +41,15 @@ Toggles digital signal processing (`ON`/`OFF`). When turned `ON` it attemps to p
 Reccomended to use when operating Voice modes.
 
 ## 12: Audio Compression
-Adjusts the compression level for transmit audio [`0` (Off) to `9` (Max)].
+Adjusts the compression level for transmit audio [`0`-`9`], `0` is Off and `9` is Max.
 
 If you are using the stock microphone a compression setting of `3` is reccomended. For more details about microphones see [[Microphone Alternatives|sBitx-Microphone-Alternatives]].
 
 ## 13: Transmit Monitor
-Adjusts the transmit monitor level playback through the speaker [`0` (Off) to `10` (Max)].
+Adjusts the transmit monitor level playback through the speaker [`0`-`10`], `0` is Off and `10` is Max.
 
 ## 14: Beat Frequency Oscillator
-Adjusts the beat frequency oscillator to move internally generated birdies out of the receive passband [`-3000`-`3000`, `0` Off].
+Adjusts the beat frequency oscillator to move internally generated birdies out of the receive passband [`-3000`-`3000`], `0` is Off.
 
 ## 15: Variable Frequency Offset Lock
 Toggles variable frequency offset lock (`ON`/`OFF`).
