@@ -22,13 +22,13 @@ The wiki is also maintained by other contributors such as KK7OIM - Thank you, Do
 ## Information & Usage
 * [[sBitx V3 Specifications|sBitx-V3-Specifications]]
 * [[sBitx Controls|sBitx-Main-Screen]]
+* [[sBitx CW Controls & Tips|sBitx-Controls-CW]]
 
 ## Tips & Modifications
 * [[Microphone Alternatives|sBitx-Microphone-Alternatives]]
 * [[Hardware Calibration|sBitx-Hardware-Calibration]]
 * [[Start sBitx Toolbox On Boot|Start-sbitx-toolbox-on-boot-up]]
 * [[Change The Mouse Pointer|How-to-change-the-mouse-pointer]]
-* [[CW Decoding Tips|CW-Decoding-Tips]]
 * [[Using XDX Cluster|Xdx-DX-Cluster]]
 * [[Setup VNC to connect to your sBitx|Setup-VNC-Viewer]]
 * [[Change the colors in the interface|How-to-Change-Colors-in-the-Interface]]

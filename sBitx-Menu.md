@@ -1,5 +1,3 @@
-Here is the start of sBitx controls and their functions. It is a work in progress,
-
 # Menu 1
 ![Image](https://github.com/DonLocke/sbitx/blob/wiki-add-menu/docs/Wiki-Resources/sBitx-Menu_1_Guide-v4.301.png)
 
@@ -15,15 +13,11 @@ Opens the web interface in the local browser.
 ## 4: Transmit Equalizer
 Toggles the transmit equalizer (`ON`/`OFF`).
 
-*TODO: What does the eq do?*
-
 ## 5: Receive Equalizer 
 Toggles the receive equalizer (`ON`/`OFF`).
 
-*TODO: What does the eq do?*
-
 ## 6: Equalizer Settings
-Opens the equalizer settings menu, for more details see [[Equalizer Guide|sBitx-Equalizer]]
+Opens the equalizer settings menu, for more details see [[Equalizer Guide|sBitx-Equalizer]].
 
 ## 7: Notch
 Toggles the notch filter to suppress interference (`ON`/`OFF`).
