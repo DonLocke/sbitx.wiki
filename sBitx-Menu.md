@@ -1,5 +1,5 @@
 # Menu 1
-![Image](https://github.com/DonLocke/sbitx/blob/wiki-add-menu/docs/Wiki-Resources/sBitx-Menu_1_Guide-v4.301.png)
+![Image](https://github.com/drexjj/sbitx/blob/main/docs/Wiki-Resources/sBitx-Menu_1_Guide-v4.301.png)
 
 ## 1: Menu
 Cycles the settings menu (`1`/`2`/`OFF`).
@@ -20,14 +20,14 @@ Toggles the receive equalizer (`ON`/`OFF`).
 Opens the equalizer settings menu, for more details see [[Equalizer Guide|sBitx-Equalizer]].
 
 ## 7: Notch
-Toggles the notch filter to suppress interference (`ON`/`OFF`).
+Toggles the notch filter to suppress interference (`ON`/`OFF`). When turned `ON` it will null out unwanted tones such as birdie noses or interference on band edges. 
 
-*TODO: Tip on when to use*
+Reccomended to use when operating CW and Voice modes.
 
 ## 8: Automatic Noise Reduction
-Toggles automatic noise reduction (`ON`/`OFF`).
+Toggles automatic noise reduction (`ON`/`OFF`). When turned `ON` it reduces the noise floor and buzzing sounds on clear signals.
 
-*TODO: Tip on when to use*
+Reccomended to use when opertaing Voice modes, can help reduce noise fatigue.
 
 ## 9: Notch Frequency
 Adjusts the notch filter frequency setting [`60`-`3000`].
@@ -36,9 +36,9 @@ Adjusts the notch filter frequency setting [`60`-`3000`].
 Adjusts the notch width in Hz [`60`-`1000`].
 
 ## 11: Digital Signal Processing
-Toggles digital signal processing (`ON`/`OFF`).
+Toggles digital signal processing (`ON`/`OFF`). When turned `ON` it attemps to pull out the wanted audio frequencies for voice modes while discarding noise.
 
-*TODO: Tip on when to use*
+Reccomended to use when operating Voice modes.
 
 ## 12: Audio Compression
 Adjusts the compression level for transmit audio [`0` (Off) to `9` (Max)].
@@ -64,7 +64,7 @@ Adjusts the tune mode drive level [`1`-`100`] for an external antenna tuner.
 Adjusts the spectrum display mode (`FULL`/`NORMAL`), only availbe in modes that don't require the console.
 
 # Menu 2
-![Image](https://github.com/DonLocke/sbitx/blob/wiki-add-menu/docs/Wiki-Resources/sBitx-Menu_2_Guide-v4.301.png)
+![Image](https://github.com/drexjj/sbitx/blob/main/docs/Wiki-Resources/sBitx-Menu_2_Guide-v4.301.png)
 
 ## 1: Menu
 Cycles the settings menu (`1`/`2`/`OFF`).
