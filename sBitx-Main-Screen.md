@@ -84,7 +84,7 @@ Queries call in the CALL field on QRZ via a web browser.
 Opens the sBitx logbook, for more detaials see [[sBitx Logbook|sBitx-Logbook]].
 
 ## 8: Menu
-Toggles settings menu (`ON`/`OFF`), for more details see [[Menu Guide|sBitx-Menu]].
+Cycles the settings menu (`1`/`2`/`OFF`), for more details see [[Menu Guide|sBitx-Menu]].
 
 ## 9: Advanced Tuning
 ![Image](https://github.com/drexjj/sbitx/blob/main/docs/Wiki-Resources/sBitx-Advanced_Tuning_Controls_Guide-v4.301.png)
@@ -112,6 +112,8 @@ Adjusts the gain, you want to adjust this so that band noise is just above the b
 
 ## 10: Main Display
 ![Image](https://github.com/drexjj/sbitx/blob/main/docs/Wiki-Resources/sBitx-Display_Guide-v4.301.png)
+
+For display controls see [[sBitx Menu 2|sBitx-Menu#Menu-2]]
 
 ### 10.1: Console
 The main text display, can be shown or hidden with then `?` setting, see [[Menu Controls|sBitx-Menu]].
