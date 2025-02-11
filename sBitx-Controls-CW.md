@@ -4,7 +4,7 @@
 ## 1: Escape
 *TODO: What does this do*
 
-## 2: Words Per Minute
+## 2: Words per Minute
 Sets the speed of the CW encoder and decoder.
 
 ## 3: Pitch
@@ -20,7 +20,7 @@ Sets the type of key being used for input (`STRAIGHT`, `LAMBIC A`, `LAMBIC B`).
 Sets the sidetone volume [`?`-`?`].
 
 ## 7: Macros
-CW Macros can be activated by clicking the button or pressing the corresponding function key. This will initait the encoder to transmit CW at the selected [Words Per Minute](#2-Words-Per-Minute). CW Macros can be adjusted in `~/sbitx/web/CW1.mc`, for more information see [[Macro Customization|sBitx-Macro-Customization-Guide]].
+CW Macros can be activated by clicking the button or pressing the corresponding function key. This will initait the encoder to transmit CW at the selected [Words per Minute](#2-Words-per-Minute). CW Macros can be adjusted in `~/sbitx/web/CW1.mc`, for more information see [[Macro Customization|sBitx-Macro-Customization-Guide]].
 
 # Tips
 
@@ -32,7 +32,7 @@ CW Reverse (`CWR`) mode is the same as CW except the signal is transmitted on LS
 
 ## Hunting
 1. Adjust the [[Step|sBitx-Main-Screen#44-step]] to 1KHz
-2. Adjust the [Bandwidth|sBitx-Main-Screen#95-bandwidth] to 1KHz
+2. Adjust the [[Bandwidth|sBitx-Main-Screen#95-bandwidth]] to 1KHz
 
 The key is to have a wide bandwidth, if you use a small bandwidth like 200Hz while your step size is 1Khz, this will result in 800Hz of skipped frequency when you step!
 
@@ -40,7 +40,7 @@ The key is to have a wide bandwidth, if you use a small bandwidth like 200Hz whi
 1. Adjust the [[Span|sBitx-Main-Screen#93-span]] to 6kHz or less.
 2. Adjust the [[Bandwidth|sBitx-Main-Screen#95-bandwidth]] to 400Hz or lower.
 3. Tune the signal so it aligns with the [Pitch](#3-pitch) line at the center of the passband.
-4. Adjust the [WPM](#2-words-per-minute) control to roughly match the signal's speed. While the speed doesn't need to be exact, it must be adjusted for decoding to work.
+4. Adjust the [Words per Minute](#2-words-per-minute) to roughly match the signal's speed. While the speed doesn't need to be exact, it must be adjusted for decoding to work.
 
 # Troubleshooting
 
